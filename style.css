@@ -302,8 +302,8 @@ nav#toc li {
 }
 
 .block:hover {
-  background-color: rgb(210, 203, 240);
-  border: 1px solid rgb(30, 16, 94);
+  background-color: rgba(211, 187, 248, 0.29);
+  border: 1.5px solid rgba(211, 187, 248, 0.7);
 }
 
 .block.highlighted {

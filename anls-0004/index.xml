@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/forest/default.xsl"?>
+<fr:tree xmlns:fr="http://www.forester-notes.org" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:xml="http://www.w3.org/XML/1998/namespace" root="false" base-url="/forest/">
+  <fr:frontmatter>
+    <fr:authors>
+      <fr:author>
+        <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+      </fr:author>
+    </fr:authors>
+    <fr:date>
+      <fr:year>2026</fr:year>
+      <fr:month>7</fr:month>
+      <fr:day>20</fr:day>
+    </fr:date>
+    <fr:uri>https://ra858.github.io/forest/anls-0004/</fr:uri>
+    <fr:display-uri>anls-0004</fr:display-uri>
+    <fr:route>/forest/anls-0004/</fr:route>
+    <fr:title text="Convergent Sequence">Convergent Sequence</fr:title>
+    <fr:taxon>Definition</fr:taxon>
+  </fr:frontmatter>
+  <fr:mainmatter>
+    <html:p>A rational sequence <fr:tex display="inline"><![CDATA[(a_{k})_{k \in  \mathbb {N}}]]></fr:tex> is called <html:em>convergent</html:em> if there is some number
+<fr:tex display="inline"><![CDATA[a]]></fr:tex> so that  <fr:tex display="inline"><![CDATA[ \forall  r \in  \mathbb {R}]]></fr:tex>, <fr:tex display="inline"><![CDATA[ \exists  N \in  \mathbb {N}]]></fr:tex> such that 
+if <fr:tex display="inline"><![CDATA[k \geq  N]]></fr:tex>, <fr:tex display="inline"><![CDATA[|a_{k}-a| < r]]></fr:tex>.</html:p>
+  </fr:mainmatter>
+  <fr:backmatter>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="References">References</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Context">Context</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Backlinks">Backlinks</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Related">Related</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Contributions">Contributions</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+  </fr:backmatter>
+</fr:tree>

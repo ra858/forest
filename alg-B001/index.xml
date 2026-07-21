@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/forest/default.xsl"?>
+<fr:tree xmlns:fr="http://www.forester-notes.org" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:xml="http://www.w3.org/XML/1998/namespace" root="false" base-url="/forest/">
+  <fr:frontmatter>
+    <fr:authors>
+      <fr:author>
+        <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+      </fr:author>
+    </fr:authors>
+    <fr:date>
+      <fr:year>2026</fr:year>
+      <fr:month>7</fr:month>
+      <fr:day>2</fr:day>
+    </fr:date>
+    <fr:uri>https://ra858.github.io/forest/alg-B001/</fr:uri>
+    <fr:display-uri>alg-B001</fr:display-uri>
+    <fr:route>/forest/alg-B001/</fr:route>
+    <fr:title text="Commutative Ring">Commutative Ring</fr:title>
+    <fr:taxon>Definition</fr:taxon>
+  </fr:frontmatter>
+  <fr:mainmatter>
+    <html:p>A set <fr:tex display="inline"><![CDATA[\mathbf {R}]]></fr:tex> is called a <html:strong><html:em>commutative ring</html:em></html:strong> if it satisfies the <fr:link href="/forest/alg-A001/" title="Rings" uri="https://ra858.github.io/forest/alg-A001/" display-uri="alg-A001" type="local">ring</fr:link> axioms and <fr:tex display="inline"><![CDATA[\cdot  ]]></fr:tex> is commutative:</html:p>
+    <fr:tree show-metadata="false">
+      <fr:frontmatter>
+        <fr:authors>
+          <fr:author>
+            <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+          </fr:author>
+        </fr:authors>
+        <fr:date>
+          <fr:year>2026</fr:year>
+          <fr:month>6</fr:month>
+          <fr:day>30</fr:day>
+        </fr:date>
+        <fr:uri>https://ra858.github.io/forest/alg-A001/</fr:uri>
+        <fr:display-uri>alg-A001</fr:display-uri>
+        <fr:route>/forest/alg-A001/</fr:route>
+        <fr:title text="Rings">Rings</fr:title>
+        <fr:taxon>Definition</fr:taxon>
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <html:p>A set <fr:tex display="inline"><![CDATA[\mathbf {R}]]></fr:tex> equipped with the binary operations <fr:tex display="inline"><![CDATA[\cdot  , +]]></fr:tex> is called a <html:strong><html:em>ring</html:em></html:strong> if it satisfies the following:</html:p>
+        <html:ol><html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a\cdot  b \in \mathbf {R}]]></fr:tex> <html:strong>(Closure in Multiplication)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a+b \in  \mathbf {R}]]></fr:tex> <html:strong>(Closure in Addition)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a \cdot  (b\cdot  c) = (a \cdot  b) \cdot  c]]></fr:tex> <html:strong>(Associativity of Multiplication)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a+(b+c) = (a+b)+c]]></fr:tex> <html:strong>(Associativity of Addition)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a + b = b + a]]></fr:tex> <html:strong>(Commutativity of Addition)</html:strong></html:li>
+  <html:li><fr:tex display="inline"><![CDATA[ \exists  1 \in  \mathbf {R} \mid  \forall  a \in  \mathbf {R}, a \cdot  1 = a]]></fr:tex> <html:strong>(Existence of Multiplicative Identity)</html:strong></html:li>
+  <html:li><fr:tex display="inline"><![CDATA[ \exists  0 \in  \mathbf {R} \mid  \forall  a \in  \mathbf {R}, a + 0 = a]]></fr:tex> <html:strong>(Existence of Additive Identity)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[ a \in  \mathbf {R}, \exists  -a \in  \mathbf {R}  \mid  (a)+(-a)=(-a)+(a)=0]]></fr:tex> <html:strong>(Existence of Additive Inverse)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a \cdot  (b+c)= a \cdot  b+ a \cdot  c]]></fr:tex> <html:strong>(Distributive Property)</html:strong></html:li></html:ol>
+      </fr:mainmatter>
+    </fr:tree>
+    <html:ul>
+      <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a \cdot  b = b \cdot  a]]></fr:tex> <html:strong>(Commutativity of Multiplication)</html:strong></html:li>
+    </html:ul>
+  </fr:mainmatter>
+  <fr:backmatter>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="References">References</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Context">Context</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+          <fr:frontmatter>
+            <fr:authors>
+              <fr:author>
+                <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+              </fr:author>
+            </fr:authors>
+            <fr:date>
+              <fr:year>2026</fr:year>
+              <fr:month>7</fr:month>
+              <fr:day>2</fr:day>
+            </fr:date>
+            <fr:uri>https://ra858.github.io/forest/alg-C001/</fr:uri>
+            <fr:display-uri>alg-C001</fr:display-uri>
+            <fr:route>/forest/alg-C001/</fr:route>
+            <fr:title text="Integral Domain">Integral Domain</fr:title>
+            <fr:taxon>Definition</fr:taxon>
+          </fr:frontmatter>
+          <fr:mainmatter>
+            <html:p>An <html:strong><html:em>integral domain</html:em></html:strong> is a nonzero <fr:link href="/forest/alg-B001/" title="Commutative Ring" uri="https://ra858.github.io/forest/alg-B001/" display-uri="alg-B001" type="local">commutative ring</fr:link> where cancellation holds. </html:p>
+            <fr:tree show-metadata="false">
+              <fr:frontmatter>
+                <fr:authors>
+                  <fr:author>
+                    <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+                  </fr:author>
+                </fr:authors>
+                <fr:date>
+                  <fr:year>2026</fr:year>
+                  <fr:month>7</fr:month>
+                  <fr:day>2</fr:day>
+                </fr:date>
+                <fr:uri>https://ra858.github.io/forest/alg-B001/</fr:uri>
+                <fr:display-uri>alg-B001</fr:display-uri>
+                <fr:route>/forest/alg-B001/</fr:route>
+                <fr:title text="Commutative Ring">Commutative Ring</fr:title>
+                <fr:taxon>Definition</fr:taxon>
+              </fr:frontmatter>
+              <fr:mainmatter>
+                <html:p>A set <fr:tex display="inline"><![CDATA[\mathbf {R}]]></fr:tex> is called a <html:strong><html:em>commutative ring</html:em></html:strong> if it satisfies the <fr:link href="/forest/alg-A001/" title="Rings" uri="https://ra858.github.io/forest/alg-A001/" display-uri="alg-A001" type="local">ring</fr:link> axioms and <fr:tex display="inline"><![CDATA[\cdot  ]]></fr:tex> is commutative:</html:p>
+                <fr:tree show-metadata="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>6</fr:month>
+                      <fr:day>30</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/alg-A001/</fr:uri>
+                    <fr:display-uri>alg-A001</fr:display-uri>
+                    <fr:route>/forest/alg-A001/</fr:route>
+                    <fr:title text="Rings">Rings</fr:title>
+                    <fr:taxon>Definition</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter>
+                    <html:p>A set <fr:tex display="inline"><![CDATA[\mathbf {R}]]></fr:tex> equipped with the binary operations <fr:tex display="inline"><![CDATA[\cdot  , +]]></fr:tex> is called a <html:strong><html:em>ring</html:em></html:strong> if it satisfies the following:</html:p>
+                    <html:ol><html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a\cdot  b \in \mathbf {R}]]></fr:tex> <html:strong>(Closure in Multiplication)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a+b \in  \mathbf {R}]]></fr:tex> <html:strong>(Closure in Addition)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a \cdot  (b\cdot  c) = (a \cdot  b) \cdot  c]]></fr:tex> <html:strong>(Associativity of Multiplication)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a+(b+c) = (a+b)+c]]></fr:tex> <html:strong>(Associativity of Addition)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a + b = b + a]]></fr:tex> <html:strong>(Commutativity of Addition)</html:strong></html:li>
+  <html:li><fr:tex display="inline"><![CDATA[ \exists  1 \in  \mathbf {R} \mid  \forall  a \in  \mathbf {R}, a \cdot  1 = a]]></fr:tex> <html:strong>(Existence of Multiplicative Identity)</html:strong></html:li>
+  <html:li><fr:tex display="inline"><![CDATA[ \exists  0 \in  \mathbf {R} \mid  \forall  a \in  \mathbf {R}, a + 0 = a]]></fr:tex> <html:strong>(Existence of Additive Identity)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[ a \in  \mathbf {R}, \exists  -a \in  \mathbf {R}  \mid  (a)+(-a)=(-a)+(a)=0]]></fr:tex> <html:strong>(Existence of Additive Inverse)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a \cdot  (b+c)= a \cdot  b+ a \cdot  c]]></fr:tex> <html:strong>(Distributive Property)</html:strong></html:li></html:ol>
+                  </fr:mainmatter>
+                </fr:tree>
+                <html:ul>
+                  <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a \cdot  b = b \cdot  a]]></fr:tex> <html:strong>(Commutativity of Multiplication)</html:strong></html:li>
+                </html:ul>
+              </fr:mainmatter>
+            </fr:tree>
+            <html:ul>
+              <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}]]></fr:tex> with <fr:tex display="inline"><![CDATA[c \neq  0]]></fr:tex> and <fr:tex display="inline"><![CDATA[a \cdot  c = b \cdot  c,]]></fr:tex> then <fr:tex display="inline"><![CDATA[a=b]]></fr:tex><html:strong>(Cancellation)</html:strong></html:li>
+            </html:ul>
+            <html:p>Equivalent statements for cancellation:</html:p>
+            <html:ul>
+              <html:li>The product of any two nonzero elements is nonzero.</html:li>
+            </html:ul>
+          </fr:mainmatter>
+        </fr:tree>
+      </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Backlinks">Backlinks</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+          <fr:frontmatter>
+            <fr:authors>
+              <fr:author>
+                <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+              </fr:author>
+            </fr:authors>
+            <fr:date>
+              <fr:year>2026</fr:year>
+              <fr:month>7</fr:month>
+              <fr:day>2</fr:day>
+            </fr:date>
+            <fr:uri>https://ra858.github.io/forest/alg-C001/</fr:uri>
+            <fr:display-uri>alg-C001</fr:display-uri>
+            <fr:route>/forest/alg-C001/</fr:route>
+            <fr:title text="Integral Domain">Integral Domain</fr:title>
+            <fr:taxon>Definition</fr:taxon>
+          </fr:frontmatter>
+          <fr:mainmatter>
+            <html:p>An <html:strong><html:em>integral domain</html:em></html:strong> is a nonzero <fr:link href="/forest/alg-B001/" title="Commutative Ring" uri="https://ra858.github.io/forest/alg-B001/" display-uri="alg-B001" type="local">commutative ring</fr:link> where cancellation holds. </html:p>
+            <fr:tree show-metadata="false">
+              <fr:frontmatter>
+                <fr:authors>
+                  <fr:author>
+                    <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+                  </fr:author>
+                </fr:authors>
+                <fr:date>
+                  <fr:year>2026</fr:year>
+                  <fr:month>7</fr:month>
+                  <fr:day>2</fr:day>
+                </fr:date>
+                <fr:uri>https://ra858.github.io/forest/alg-B001/</fr:uri>
+                <fr:display-uri>alg-B001</fr:display-uri>
+                <fr:route>/forest/alg-B001/</fr:route>
+                <fr:title text="Commutative Ring">Commutative Ring</fr:title>
+                <fr:taxon>Definition</fr:taxon>
+              </fr:frontmatter>
+              <fr:mainmatter>
+                <html:p>A set <fr:tex display="inline"><![CDATA[\mathbf {R}]]></fr:tex> is called a <html:strong><html:em>commutative ring</html:em></html:strong> if it satisfies the <fr:link href="/forest/alg-A001/" title="Rings" uri="https://ra858.github.io/forest/alg-A001/" display-uri="alg-A001" type="local">ring</fr:link> axioms and <fr:tex display="inline"><![CDATA[\cdot  ]]></fr:tex> is commutative:</html:p>
+                <fr:tree show-metadata="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>6</fr:month>
+                      <fr:day>30</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/alg-A001/</fr:uri>
+                    <fr:display-uri>alg-A001</fr:display-uri>
+                    <fr:route>/forest/alg-A001/</fr:route>
+                    <fr:title text="Rings">Rings</fr:title>
+                    <fr:taxon>Definition</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter>
+                    <html:p>A set <fr:tex display="inline"><![CDATA[\mathbf {R}]]></fr:tex> equipped with the binary operations <fr:tex display="inline"><![CDATA[\cdot  , +]]></fr:tex> is called a <html:strong><html:em>ring</html:em></html:strong> if it satisfies the following:</html:p>
+                    <html:ol><html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a\cdot  b \in \mathbf {R}]]></fr:tex> <html:strong>(Closure in Multiplication)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a+b \in  \mathbf {R}]]></fr:tex> <html:strong>(Closure in Addition)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a \cdot  (b\cdot  c) = (a \cdot  b) \cdot  c]]></fr:tex> <html:strong>(Associativity of Multiplication)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a+(b+c) = (a+b)+c]]></fr:tex> <html:strong>(Associativity of Addition)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a + b = b + a]]></fr:tex> <html:strong>(Commutativity of Addition)</html:strong></html:li>
+  <html:li><fr:tex display="inline"><![CDATA[ \exists  1 \in  \mathbf {R} \mid  \forall  a \in  \mathbf {R}, a \cdot  1 = a]]></fr:tex> <html:strong>(Existence of Multiplicative Identity)</html:strong></html:li>
+  <html:li><fr:tex display="inline"><![CDATA[ \exists  0 \in  \mathbf {R} \mid  \forall  a \in  \mathbf {R}, a + 0 = a]]></fr:tex> <html:strong>(Existence of Additive Identity)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[ a \in  \mathbf {R}, \exists  -a \in  \mathbf {R}  \mid  (a)+(-a)=(-a)+(a)=0]]></fr:tex> <html:strong>(Existence of Additive Inverse)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a \cdot  (b+c)= a \cdot  b+ a \cdot  c]]></fr:tex> <html:strong>(Distributive Property)</html:strong></html:li></html:ol>
+                  </fr:mainmatter>
+                </fr:tree>
+                <html:ul>
+                  <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a \cdot  b = b \cdot  a]]></fr:tex> <html:strong>(Commutativity of Multiplication)</html:strong></html:li>
+                </html:ul>
+              </fr:mainmatter>
+            </fr:tree>
+            <html:ul>
+              <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}]]></fr:tex> with <fr:tex display="inline"><![CDATA[c \neq  0]]></fr:tex> and <fr:tex display="inline"><![CDATA[a \cdot  c = b \cdot  c,]]></fr:tex> then <fr:tex display="inline"><![CDATA[a=b]]></fr:tex><html:strong>(Cancellation)</html:strong></html:li>
+            </html:ul>
+            <html:p>Equivalent statements for cancellation:</html:p>
+            <html:ul>
+              <html:li>The product of any two nonzero elements is nonzero.</html:li>
+            </html:ul>
+          </fr:mainmatter>
+        </fr:tree>
+      </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Related">Related</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+          <fr:frontmatter>
+            <fr:authors>
+              <fr:author>
+                <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+              </fr:author>
+            </fr:authors>
+            <fr:date>
+              <fr:year>2026</fr:year>
+              <fr:month>6</fr:month>
+              <fr:day>30</fr:day>
+            </fr:date>
+            <fr:uri>https://ra858.github.io/forest/alg-A001/</fr:uri>
+            <fr:display-uri>alg-A001</fr:display-uri>
+            <fr:route>/forest/alg-A001/</fr:route>
+            <fr:title text="Rings">Rings</fr:title>
+            <fr:taxon>Definition</fr:taxon>
+          </fr:frontmatter>
+          <fr:mainmatter>
+            <html:p>A set <fr:tex display="inline"><![CDATA[\mathbf {R}]]></fr:tex> equipped with the binary operations <fr:tex display="inline"><![CDATA[\cdot  , +]]></fr:tex> is called a <html:strong><html:em>ring</html:em></html:strong> if it satisfies the following:</html:p>
+            <html:ol><html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a\cdot  b \in \mathbf {R}]]></fr:tex> <html:strong>(Closure in Multiplication)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a+b \in  \mathbf {R}]]></fr:tex> <html:strong>(Closure in Addition)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a \cdot  (b\cdot  c) = (a \cdot  b) \cdot  c]]></fr:tex> <html:strong>(Associativity of Multiplication)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a+(b+c) = (a+b)+c]]></fr:tex> <html:strong>(Associativity of Addition)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a + b = b + a]]></fr:tex> <html:strong>(Commutativity of Addition)</html:strong></html:li>
+  <html:li><fr:tex display="inline"><![CDATA[ \exists  1 \in  \mathbf {R} \mid  \forall  a \in  \mathbf {R}, a \cdot  1 = a]]></fr:tex> <html:strong>(Existence of Multiplicative Identity)</html:strong></html:li>
+  <html:li><fr:tex display="inline"><![CDATA[ \exists  0 \in  \mathbf {R} \mid  \forall  a \in  \mathbf {R}, a + 0 = a]]></fr:tex> <html:strong>(Existence of Additive Identity)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[ a \in  \mathbf {R}, \exists  -a \in  \mathbf {R}  \mid  (a)+(-a)=(-a)+(a)=0]]></fr:tex> <html:strong>(Existence of Additive Inverse)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a \cdot  (b+c)= a \cdot  b+ a \cdot  c]]></fr:tex> <html:strong>(Distributive Property)</html:strong></html:li></html:ol>
+          </fr:mainmatter>
+        </fr:tree>
+      </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Contributions">Contributions</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+  </fr:backmatter>
+</fr:tree>

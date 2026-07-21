@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/forest/default.xsl"?>
+<fr:tree xmlns:fr="http://www.forester-notes.org" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:xml="http://www.w3.org/XML/1998/namespace" root="false" base-url="/forest/">
+  <fr:frontmatter>
+    <fr:authors>
+      <fr:author>
+        <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+      </fr:author>
+    </fr:authors>
+    <fr:date>
+      <fr:year>2026</fr:year>
+      <fr:month>7</fr:month>
+      <fr:day>1</fr:day>
+    </fr:date>
+    <fr:uri>https://ra858.github.io/forest/alg-0006/</fr:uri>
+    <fr:display-uri>alg-0006</fr:display-uri>
+    <fr:route>/forest/alg-0006/</fr:route>
+    <fr:title text="Ordered Ring">Ordered Ring</fr:title>
+    <fr:taxon>Definition</fr:taxon>
+  </fr:frontmatter>
+  <fr:mainmatter>
+    <html:p>We say that a ring <fr:tex display="inline"><![CDATA[R]]></fr:tex> is a <html:strong><html:em>ordered ring</html:em></html:strong> if its set is totally ordered and <fr:tex display="inline"><![CDATA[\cdot  , +]]></fr:tex> satisfies the following:</html:p>
+    <fr:tree show-metadata="false">
+      <fr:frontmatter>
+        <fr:authors>
+          <fr:author>
+            <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+          </fr:author>
+        </fr:authors>
+        <fr:date>
+          <fr:year>2026</fr:year>
+          <fr:month>6</fr:month>
+          <fr:day>30</fr:day>
+        </fr:date>
+        <fr:uri>https://ra858.github.io/forest/alg-0003/</fr:uri>
+        <fr:display-uri>alg-0003</fr:display-uri>
+        <fr:route>/forest/alg-0003/</fr:route>
+        <fr:title text="Rules of Ordering">Rules of Ordering</fr:title>
+        <fr:taxon>Definition</fr:taxon>
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <html:p>We say that a set is <html:strong><html:em>totally ordered</html:em></html:strong> if the relation <fr:tex display="inline"><![CDATA[<]]></fr:tex> on the set <fr:tex display="inline"><![CDATA[A]]></fr:tex> satisfies the following properties:</html:p>
+        <html:ul><html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbb {A},]]></fr:tex> then only one of the following holds: <fr:tex display="inline"><![CDATA[a<b, a=b, a>b]]></fr:tex> <html:strong>(Trichotomy)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbb {A}]]></fr:tex> with <fr:tex display="inline"><![CDATA[a<b, b<c]]></fr:tex>, then it follows that <fr:tex display="inline"><![CDATA[a<c]]></fr:tex>. <html:strong>(Transitivity)</html:strong></html:li></html:ul>
+      </fr:mainmatter>
+    </fr:tree>
+    <html:ul><html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbb {A}]]></fr:tex> with <fr:tex display="inline"><![CDATA[a<b]]></fr:tex>, then <fr:tex display="inline"><![CDATA[a+c<b+c]]></fr:tex>. <html:strong>(Addition)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbb {A}, a<b]]></fr:tex> and <fr:tex display="inline"><![CDATA[c>0, a \cdot  c < b \cdot  c]]></fr:tex></html:li></html:ul>
+  </fr:mainmatter>
+  <fr:backmatter>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="References">References</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Context">Context</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Backlinks">Backlinks</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+          <fr:frontmatter>
+            <fr:authors>
+              <fr:author>
+                <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+              </fr:author>
+            </fr:authors>
+            <fr:date>
+              <fr:year>2026</fr:year>
+              <fr:month>7</fr:month>
+              <fr:day>2</fr:day>
+            </fr:date>
+            <fr:uri>https://ra858.github.io/forest/alg-0007/</fr:uri>
+            <fr:display-uri>alg-0007</fr:display-uri>
+            <fr:route>/forest/alg-0007/</fr:route>
+            <fr:title text="There are no integers between 0 and 1">There are no integers between <fr:tex display="inline"><![CDATA[0]]></fr:tex> and <fr:tex display="inline"><![CDATA[1]]></fr:tex></fr:title>
+            <fr:taxon>Theorem</fr:taxon>
+          </fr:frontmatter>
+          <fr:mainmatter><html:p><html:strong>There are no integers between <fr:tex display="inline"><![CDATA[0]]></fr:tex> and <fr:tex display="inline"><![CDATA[1]]></fr:tex>.</html:strong></html:p>
+  
+    
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>2</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+  <html:p>For the sake of contradiction, assume that the set <fr:tex display="inline"><![CDATA[A= \{a \in  \mathbb {Z}  \mid  0<a<1 \}]]></fr:tex> is nonempty.
+  Then, it by the <fr:link href="/forest/alg-0004/" title="Well-Ordering Principle for \mathbb {Z}" uri="https://ra858.github.io/forest/alg-0004/" display-uri="alg-0004" type="local">Well-Ordering Principle of <fr:tex display="inline"><![CDATA[\mathbb {Z}]]></fr:tex></fr:link>, there is a minimum <fr:tex display="inline"><![CDATA[a_{0}]]></fr:tex> of the set. 
+  Since <fr:tex display="inline"><![CDATA[0<a_{0}<1]]></fr:tex>, using the multiplicative property of <fr:link href="/forest/alg-0006/" title="Ordered Ring" uri="https://ra858.github.io/forest/alg-0006/" display-uri="alg-0006" type="local">ordered rings</fr:link>, <fr:tex display="inline"><![CDATA[0<a_{0}^2<a_{0}]]></fr:tex>. 
+  Considering that <fr:tex display="inline"><![CDATA[\mathbb {Z}]]></fr:tex> is closed under multiplication, <fr:tex display="inline"><![CDATA[a_{0}^2 \in  A]]></fr:tex>, contradicting the assumption
+  that <fr:tex display="inline"><![CDATA[a_{0}]]></fr:tex> is the least element of <fr:tex display="inline"><![CDATA[A]]></fr:tex>. <fr:tex display="inline"><![CDATA[\blacksquare ]]></fr:tex></html:p>
+</fr:mainmatter></fr:tree>
+  
+</fr:mainmatter>
+        </fr:tree>
+      </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Related">Related</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Contributions">Contributions</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+  </fr:backmatter>
+</fr:tree>

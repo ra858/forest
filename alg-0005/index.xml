@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/forest/default.xsl"?>
+<fr:tree xmlns:fr="http://www.forester-notes.org" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:xml="http://www.w3.org/XML/1998/namespace" root="false" base-url="/forest/">
+  <fr:frontmatter>
+    <fr:authors>
+      <fr:author>
+        <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+      </fr:author>
+    </fr:authors>
+    <fr:date>
+      <fr:year>2026</fr:year>
+      <fr:month>7</fr:month>
+      <fr:day>1</fr:day>
+    </fr:date>
+    <fr:uri>https://ra858.github.io/forest/alg-0005/</fr:uri>
+    <fr:display-uri>alg-0005</fr:display-uri>
+    <fr:route>/forest/alg-0005/</fr:route>
+    <fr:title text="Induction on \mathbb {N}">Induction on <fr:tex display="inline"><![CDATA[\mathbb {N}]]></fr:tex></fr:title>
+    <fr:taxon>Theorem</fr:taxon>
+  </fr:frontmatter>
+  <fr:mainmatter><html:p><html:em>Let <fr:tex display="inline"><![CDATA[A]]></fr:tex> be a set of positive integers such that <fr:tex display="inline"><![CDATA[1 \in  A]]></fr:tex> and the property that <fr:tex display="inline"><![CDATA[k \in  A]]></fr:tex> implies  <fr:tex display="inline"><![CDATA[k+1 \in  A]]></fr:tex>. 
+Then <fr:tex display="inline"><![CDATA[A]]></fr:tex> is set of all positive integers.</html:em></html:p>
+  
+    
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>1</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter> 
+    <html:p>Let <fr:tex display="inline"><![CDATA[B =\{ n \in  \mathbb {N} \mid  n \notin  A \}]]></fr:tex>. Since <fr:tex display="inline"><![CDATA[B]]></fr:tex> is a subset of the positive integers, it also satisfies the Well-Ordering Principle.</html:p>
+    <fr:tree show-metadata="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>6</fr:month><fr:day>29</fr:day></fr:date><fr:uri>https://ra858.github.io/forest/alg-0004/</fr:uri><fr:display-uri>alg-0004</fr:display-uri><fr:route>/forest/alg-0004/</fr:route><fr:title text="Well-Ordering Principle for \mathbb {Z}">Well-Ordering Principle for <fr:tex display="inline"><![CDATA[\mathbb {Z}]]></fr:tex></fr:title><fr:taxon>Definition</fr:taxon></fr:frontmatter><fr:mainmatter><html:p>If <fr:tex display="inline"><![CDATA[A]]></fr:tex> is a nonempty subset of positive integers, then <fr:tex display="inline"><![CDATA[A]]></fr:tex> has a least element. In other words, there exists
+an element <fr:tex display="inline"><![CDATA[a_{0} \in  A,]]></fr:tex> such that for all <fr:tex display="inline"><![CDATA[a \in  A]]></fr:tex> ,<fr:tex display="inline"><![CDATA[a_{0} \leq  a]]></fr:tex>.    </html:p></fr:mainmatter></fr:tree>
+    <html:p>Let the least element of <fr:tex display="inline"><![CDATA[B]]></fr:tex> be denoted <fr:tex display="inline"><![CDATA[b_{0}]]></fr:tex>. By the definition of <fr:tex display="inline"><![CDATA[B]]></fr:tex>, <fr:tex display="inline"><![CDATA[b_{0} \notin  A]]></fr:tex>, but then <fr:tex display="inline"><![CDATA[b_{0}-1]]></fr:tex> also cannot be in <fr:tex display="inline"><![CDATA[A]]></fr:tex>, and since <fr:link href="/forest/alg-0007/" title="There are no integers between 0 and 1" uri="https://ra858.github.io/forest/alg-0007/" display-uri="alg-0007" type="local">1 is the smallest positive integer</fr:link>, <fr:tex display="inline"><![CDATA[b_{0}>1]]></fr:tex> and <fr:tex display="inline"><![CDATA[b_{0}-1 \in  \mathbb {N}]]></fr:tex>. 
+    Thus, <fr:tex display="inline"><![CDATA[b_{0}-1]]></fr:tex> is an element of <fr:tex display="inline"><![CDATA[B]]></fr:tex>. 
+    Since <fr:tex display="inline"><![CDATA[b_{0}-1 < b_{0}]]></fr:tex>, <fr:tex display="inline"><![CDATA[b_{0}]]></fr:tex> is not the least element of <fr:tex display="inline"><![CDATA[A]]></fr:tex>, which is a contradiction. Thus, <fr:tex display="inline"><![CDATA[B]]></fr:tex> must be the empty set, and <fr:tex display="inline"><![CDATA[A]]></fr:tex> is the entire set of positive integers. 
+    <fr:tex display="inline"><![CDATA[\blacksquare ]]></fr:tex></html:p>  
+  </fr:mainmatter></fr:tree>
+  
+</fr:mainmatter>
+  <fr:backmatter>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="References">References</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Context">Context</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Backlinks">Backlinks</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Related">Related</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+          <fr:frontmatter>
+            <fr:authors>
+              <fr:author>
+                <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+              </fr:author>
+            </fr:authors>
+            <fr:date>
+              <fr:year>2026</fr:year>
+              <fr:month>7</fr:month>
+              <fr:day>2</fr:day>
+            </fr:date>
+            <fr:uri>https://ra858.github.io/forest/alg-0007/</fr:uri>
+            <fr:display-uri>alg-0007</fr:display-uri>
+            <fr:route>/forest/alg-0007/</fr:route>
+            <fr:title text="There are no integers between 0 and 1">There are no integers between <fr:tex display="inline"><![CDATA[0]]></fr:tex> and <fr:tex display="inline"><![CDATA[1]]></fr:tex></fr:title>
+            <fr:taxon>Theorem</fr:taxon>
+          </fr:frontmatter>
+          <fr:mainmatter><html:p><html:strong>There are no integers between <fr:tex display="inline"><![CDATA[0]]></fr:tex> and <fr:tex display="inline"><![CDATA[1]]></fr:tex>.</html:strong></html:p>
+  
+    
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>2</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+  <html:p>For the sake of contradiction, assume that the set <fr:tex display="inline"><![CDATA[A= \{a \in  \mathbb {Z}  \mid  0<a<1 \}]]></fr:tex> is nonempty.
+  Then, it by the <fr:link href="/forest/alg-0004/" title="Well-Ordering Principle for \mathbb {Z}" uri="https://ra858.github.io/forest/alg-0004/" display-uri="alg-0004" type="local">Well-Ordering Principle of <fr:tex display="inline"><![CDATA[\mathbb {Z}]]></fr:tex></fr:link>, there is a minimum <fr:tex display="inline"><![CDATA[a_{0}]]></fr:tex> of the set. 
+  Since <fr:tex display="inline"><![CDATA[0<a_{0}<1]]></fr:tex>, using the multiplicative property of <fr:link href="/forest/alg-0006/" title="Ordered Ring" uri="https://ra858.github.io/forest/alg-0006/" display-uri="alg-0006" type="local">ordered rings</fr:link>, <fr:tex display="inline"><![CDATA[0<a_{0}^2<a_{0}]]></fr:tex>. 
+  Considering that <fr:tex display="inline"><![CDATA[\mathbb {Z}]]></fr:tex> is closed under multiplication, <fr:tex display="inline"><![CDATA[a_{0}^2 \in  A]]></fr:tex>, contradicting the assumption
+  that <fr:tex display="inline"><![CDATA[a_{0}]]></fr:tex> is the least element of <fr:tex display="inline"><![CDATA[A]]></fr:tex>. <fr:tex display="inline"><![CDATA[\blacksquare ]]></fr:tex></html:p>
+</fr:mainmatter></fr:tree>
+  
+</fr:mainmatter>
+        </fr:tree>
+      </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Contributions">Contributions</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+  </fr:backmatter>
+</fr:tree>
