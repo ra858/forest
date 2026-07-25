@@ -102,6 +102,7 @@ there exists a bijection between <fr:tex display="inline"><![CDATA[A]]></fr:tex>
               <fr:mainmatter />
             </fr:tree>
             <html:p>read more of the dtt book</html:p>
+            <html:p />
           </fr:mainmatter>
         </fr:tree>
       </fr:mainmatter>

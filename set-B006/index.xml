@@ -4,7 +4,7 @@
   <fr:frontmatter>
     <fr:authors>
       <fr:author>
-        <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+        <fr:link href="https://ra858.github.io/forest/ra858/" type="external">ra858</fr:link>
       </fr:author>
     </fr:authors>
     <fr:date>
@@ -20,7 +20,7 @@
   </fr:frontmatter>
   <fr:mainmatter>
     <html:p>The <html:strong>axiom of countable choice</html:strong> states that any countable set of nonempty sets has a choice function. It is a weaker statement of the 
-<fr:link href="/forest/set-A006/" title="Axiom of Choice" uri="https://ra858.github.io/forest/set-A006/" display-uri="set-A006" type="local">Axiom of Choice</fr:link></html:p>
+<fr:link href="https://ra858.github.io/forest/set-A006.tree" type="external">Axiom of Choice</fr:link></html:p>
   </fr:mainmatter>
   <fr:backmatter>
     <fr:tree show-metadata="false" hidden-when-empty="true">
@@ -49,30 +49,7 @@
         <fr:authors />
         <fr:title text="Related">Related</fr:title>
       </fr:frontmatter>
-      <fr:mainmatter>
-        <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
-          <fr:frontmatter>
-            <fr:authors>
-              <fr:author>
-                <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
-              </fr:author>
-            </fr:authors>
-            <fr:date>
-              <fr:year>2026</fr:year>
-              <fr:month>7</fr:month>
-              <fr:day>18</fr:day>
-            </fr:date>
-            <fr:uri>https://ra858.github.io/forest/set-A006/</fr:uri>
-            <fr:display-uri>set-A006</fr:display-uri>
-            <fr:route>/forest/set-A006/</fr:route>
-            <fr:title text="Axiom of Choice">Axiom of Choice</fr:title>
-            <fr:taxon>Definition</fr:taxon>
-          </fr:frontmatter>
-          <fr:mainmatter>
-            <html:p>The <html:strong>axiom of choice</html:strong> states that any set of nonempty sets has a choice function.</html:p>
-          </fr:mainmatter>
-        </fr:tree>
-      </fr:mainmatter>
+      <fr:mainmatter />
     </fr:tree>
     <fr:tree show-metadata="false" hidden-when-empty="true">
       <fr:frontmatter>
