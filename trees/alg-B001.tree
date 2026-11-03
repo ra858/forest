@@ -1,0 +1,11 @@
+\import{common}
+\title{Commutative Ring}
+\date{2026-07-02}
+\author{cascadeperidot}
+\taxon{Definition}
+\p{A set #{\mathbf{R}} is called a \strong{\em{commutative ring}} if it satisfies the [ring](alg-A001) axioms and #{\cdot } is commutative:}
+\transclude{alg-A001}
+\ul{
+  \li{If #{a,b \in \mathbf{R}, a \cdot b = b \cdot a} \strong{(Commutativity of Multiplication)}}
+}
+

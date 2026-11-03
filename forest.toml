@@ -1,4 +1,6 @@
 [forest]
 trees = ["trees"]  # The directories in which your trees are stored
 assets = ["assets"] # The directories in which your assets are stored
+home = "clearing"
 url = "https://ra858.github.io/forest/"
+prefixes = ["alg", "anls", "dtt", "lnal", "set"] # Prefix picker for forester.nvim's :Forester new

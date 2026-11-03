@@ -1,0 +1,11 @@
+\import{common}
+\title{Cauchy implies Bounded}
+\date{2026-07-20}
+\author{cascadeperidot}
+\taxon{Theorem}
+\p{\strong{If a rational sequence #{(a_{k})_{k \in  \mathbb{N}}} is [Cauchy](anls-0003), then it is bounded.}}
+\proof{
+  Since the sequence is cauchy, choose some finite #{r}. Then if #{N \leq n,m}, it follows that #{a_{m}-a_{n} < r}.
+  Thus, if #{N \leq k}, #{|a_{k}-a_{N}|<r}, and #{|a_{k}|-|a_{N}| \leq |a_{k}-a_{N}|<r}, so #{|a_{k}| < |a_{N}|+r}. Thus, by taking the maximum of 
+  the finite number of entries up to #{a_{N}} and #{|a_{N}|+r}, we can see that the sequence is indeed bounded. #{\blacksquare}
+}

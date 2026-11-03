@@ -1,0 +1,7 @@
+\import{common}
+\title{Finite Set}
+\date{2026-07-01}
+\author{cascadeperidot}
+\taxon{Definition}
+\p{A set #{A} is called a \strong{\em{finite set}} if there is a bijection between #{A} and some set #{\{1,2, \ldots , n\}}, the set of all positive integers less than
+or equal to #{n}. In this case #{A} is said to have #{n} elements.}

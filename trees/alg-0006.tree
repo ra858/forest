@@ -1,0 +1,11 @@
+\import{common}
+\title{Ordered Ring}
+\date{2026-07-01}
+\author{cascadeperidot}
+\taxon{Definition}
+\p{We say that a ring #{R} is a \strong{\em{ordered ring}} if its set is totally ordered and #{\cdot , +} satisfies the following:}
+\transclude{alg-0003}
+\ul{
+  \li{If #{a,b,c \in \mathbb{A}} with #{a<b}, then #{a+c<b+c}. \strong{(Addition)}}
+  \li{If #{a,b,c \in \mathbb{A}, a<b} and #{c>0, a \cdot c < b \cdot c}}
+}

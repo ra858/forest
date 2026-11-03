@@ -1,0 +1,14 @@
+\import{common}
+\title{Integral Domain}
+\date{2026-07-02}
+\author{cascadeperidot}
+\taxon{Definition}
+\p{An \strong{\em{integral domain}} is a nonzero [commutative ring](alg-B001) where cancellation holds. }
+\transclude{alg-B001}
+\ul{
+  \li{If #{a,b,c \in \mathbf{R}} with #{c \neq 0} and #{a \cdot c = b \cdot c,} then #{a=b}\strong{(Cancellation)}}
+}
+\p{Equivalent statements for cancellation:}
+\ul{
+  \li{The product of any two nonzero elements is nonzero.}
+}

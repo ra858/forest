@@ -1,0 +1,10 @@
+\import{common}
+\title{Vector Space}
+\date{2026-07-02}
+\author{cascadeperidot}
+\taxon{Definition}
+\p{A set #{V} along with scalar multiplication and addition operations is said to be a \strong{\em{Vector Space}} if it 
+satisfies the following properties:}
+\p{*Vector Spaces can be thought of as an \strong{abelian group}, combined with a [field](alg-D001). The addition
+operation is equivalent to the group operation, as it is commutative, and has an inverse and identity, while 
+scalar multiplication is the one that satisfies the field axioms. Distributivity between + and #{\cdot} holds.}

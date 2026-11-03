@@ -1,0 +1,8 @@
+\import{common}
+\title{Axiom of Countable Choice}
+\date{2026-07-03}
+\author{ra858}
+\taxon{Definition}
+\p{The \strong{axiom of countable choice} states that any countable set of nonempty sets has a choice function. It is a weaker statement of the 
+[Axiom of Choice](set-A006.tree)}
+

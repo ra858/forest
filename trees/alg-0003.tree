@@ -1,0 +1,10 @@
+\import{common}
+\title{Rules of Ordering}
+\date{2026-06-30}
+\author{cascadeperidot}
+\taxon{Definition}
+\p{We say that a set is \strong{\em{totally ordered}} if the relation #{<} on the set #{A} satisfies the following properties:}
+\ul{
+  \li{If #{a,b \in \mathbb{A},} then only one of the following holds: #{a<b, a=b, a>b} \strong{(Trichotomy)}}
+  \li{If #{a,b,c \in \mathbb{A}} with #{a<b, b<c}, then it follows that #{a<c}. \strong{(Transitivity)}}
+}

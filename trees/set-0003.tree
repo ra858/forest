@@ -1,0 +1,16 @@
+\import{common}
+\title{#{\mathbb{Q}} is countable}
+\date{2026-07-02}
+\author{cascadeperidot}
+\taxon{Theorem}
+\p{\strong{There is a bijection between #{\mathbb{Q}} and #{\mathbb{N}}.}}
+\proof{
+  \p{By [Schroeder-Bernstein](set-0002), it suffices to prove that there are injections from
+  #{\mathbb{Q}} to #{\mathbb{N}} and #{\mathbb{N}} to #{\mathbb{Q}.}}
+  \p{For the latter, there is the obvious injection ##{f(n)=n} For the former, ##{f(\frac{p}{q})= 2^{p}\cdot 3^{q} \cdot 5^{\phi(\frac{p}{q})}} where #{\frac{p}{q}} is the canonical
+  form, (defining #{\phi(p/q) = 0} if its input is negative and #{1} if positive,) makes an injection. #{\blacksquare}}
+  (note this also functions as a proof of \strong{The cartesian product of two countable sets is countable}.)
+}
+\proof{
+ \p{An alternate proof is equivalent to proving that a [Union of countably many countable sets is countable](set-0004).} 
+}

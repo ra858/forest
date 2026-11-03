@@ -1,0 +1,15 @@
+\import{common}
+\title{Induction on #{\mathbb{N}}}
+\date{2026-07-01}
+\author{cascadeperidot}
+\taxon{Theorem}
+\p{\em{Let #{A} be a set of positive integers such that #{1 \in A} and the property that #{k \in A} implies  #{k+1 \in A}. 
+Then #{A} is set of all positive integers.}}
+\proof{ 
+    \p{Let #{B =\{ n \in \mathbb{N} \mid n \notin A \}}. Since #{B} is a subset of the positive integers, it also satisfies the Well-Ordering Principle.}
+    \transclude{alg-0004}
+    \p{Let the least element of #{B} be denoted #{b_{0}}. By the definition of #{B}, #{b_{0} \notin A}, but then #{b_{0}-1} also cannot be in #{A}, and since [1 is the smallest positive integer](alg-0007), #{b_{0}>1} and #{b_{0}-1 \in \mathbb{N}}. 
+    Thus, #{b_{0}-1} is an element of #{B}. 
+    Since #{b_{0}-1 < b_{0}}, #{b_{0}} is not the least element of #{A}, which is a contradiction. Thus, #{B} must be the empty set, and #{A} is the entire set of positive integers. 
+    #{\blacksquare}}  
+  }

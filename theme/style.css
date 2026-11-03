@@ -31,10 +31,12 @@
   font-weight: 700;
   font-style: italic;
 }
-
 :root {
   --content-gap: 15px;
   --radius: 5px;
+  --font: "NCM", serif;
+  --monospace: "Computer Modern Typewriter", monospace;
+  --secondary: #888;
 }
 
 h1,
@@ -128,7 +130,7 @@ mrow:hover {
 
 article>section>details>summary>header>h1>.taxon {
   display: block;
-  font-size: .7em;
+  font-size: .9em;
   color: #888;
   padding-bottom: 5pt;
 }
@@ -300,8 +302,8 @@ nav#toc li {
 }
 
 .block:hover {
-  background-color: rgb(75, 97, 168);
-  border: 1px solid rgb(143, 116, 227);
+  background-color: #ddeefe; 
+  border: 1px solid #334454; 
 }
 
 .block.highlighted {

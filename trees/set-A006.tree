@@ -1,0 +1,6 @@
+\import{common}
+\title{Axiom of Choice}
+\date{2026-07-18}
+\author{cascadeperidot}
+\taxon{Definition}
+\p{The \strong{axiom of choice} states that any set of nonempty sets has a choice function.}

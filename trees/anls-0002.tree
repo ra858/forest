@@ -1,0 +1,9 @@
+\import{common}
+\title{Archimedean Property of #{\mathbb{R}}}
+\date{2026-07-18}
+\author{cascadeperidot}
+\taxon{Theorem}
+\p{ If #{a,b} are both positive real numbers, there must exist positive integer #{n} such that #{na>b}.}
+\proof{
+  \p{}
+}

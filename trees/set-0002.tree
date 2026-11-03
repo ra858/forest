@@ -1,0 +1,11 @@
+\import{common}
+\title{Schroeder-Bernstein Theorem}
+\taxon{Theorem}
+\date{2026-07-01}
+\author{cascadeperidot}
+\p{\em{If #{A} and #{B} are sets and if there exist injections #{f: A \rightarrow B} and #{g: B \rightarrow A}, then
+there exists a bijection between #{A} and #{B}. }}
+
+\proof{
+  \p{}
+}

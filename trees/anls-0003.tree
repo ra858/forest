@@ -1,0 +1,9 @@
+\import{common}
+\title{Cauchy Sequence}
+\date{2026-07-20}
+\author{cascadeperidot}
+\taxon{Definition}
+\p{A rational sequence #{(a_{k})_{k \in \mathbb{N}}} is called \em{Cauchy} if 
+#{ \forall r \in  \mathbb{Q}} , #{ \exists N \in \mathbb{N}} such that if natural numbers #{n,m} satisfy 
+#{N \leq n,m }, #{|a_{n}-a_{m}| \leq r}.
+}

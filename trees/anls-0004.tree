@@ -1,0 +1,8 @@
+\import{common}
+\title{Convergent Sequence}
+\date{2026-07-20}
+\author{cascadeperidot}
+\taxon{Definition}
+\p{A rational sequence #{(a_{k})_{k \in \mathbb{N}}} is called \em{convergent} if there is some number
+#{a} so that  #{ \forall r \in \mathbb{R}}, #{ \exists N \in \mathbb{N}} such that 
+if #{k \geq N}, #{|a_{k}-a| < r}.}

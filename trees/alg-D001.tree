@@ -1,0 +1,10 @@
+\import{common}
+\title{Field}
+\date{2026-07-02}
+\author{cascadeperidot}
+\taxon{Definition}
+\p{A \strong{\em{field}} #{\mathbf{F}} is an [integral domain](alg-C001) that also has a multiplicative inverse.}
+\transclude{alg-C001}
+\ul{
+  \li{If #{\in \mathbf{F}, \exists a^{-1}} such that #{a \cdot a^{-1} = 1}}
+}

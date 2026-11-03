@@ -1,0 +1,17 @@
+\import{common}
+\title{Rings}
+\date{2026-06-30}
+\author{cascadeperidot}
+\taxon{Definition}
+\p{A set #{\mathbf{R}} equipped with the binary operations #{\cdot , +} is called a \strong{\em{ring}} if it satisfies the following:}
+\ol{
+  \li{If #{a,b \in \mathbf{R}, a\cdot b \in\mathbf{R}} \strong{(Closure in Multiplication)}}
+  \li{If #{a,b \in \mathbf{R}, a+b \in \mathbf{R}} \strong{(Closure in Addition)}}
+  \li{If #{a,b,c \in \mathbf{R}, a \cdot (b\cdot c) = (a \cdot b) \cdot c} \strong{(Associativity of Multiplication)}}
+  \li{If #{a,b,c \in \mathbf{R}, a+(b+c) = (a+b)+c} \strong{(Associativity of Addition)}}
+  \li{If #{a,b \in \mathbf{R}, a + b = b + a} \strong{(Commutativity of Addition)}}
+  \li{ #{ \exists 1 \in \mathbf{R} \mid \forall a \in \mathbf{R}, a \cdot 1 = a} \strong{(Existence of Multiplicative Identity)}}
+  \li{ #{ \exists 0 \in \mathbf{R} \mid \forall a \in \mathbf{R}, a + 0 = a} \strong{(Existence of Additive Identity)}}
+  \li{If #{ a \in \mathbf{R}, \exists -a \in \mathbf{R}  \mid (a)+(-a)=(-a)+(a)=0} \strong{(Existence of Additive Inverse)}}
+  \li{If #{a,b,c \in \mathbf{R}, a \cdot (b+c)= a \cdot b+ a \cdot c} \strong{(Distributive Property)}}
+}

@@ -1,0 +1,13 @@
+\import{common}
+\title{There are no integers between #{0} and #{1}}
+\date{2026-07-02}
+\author{cascadeperidot}
+\taxon{Theorem}
+\p{\strong{There are no integers between #{0} and #{1}.}}
+\proof{
+  \p{For the sake of contradiction, assume that the set #{A= \{a \in \mathbb{Z}  \mid 0<a<1 \}} is nonempty.
+  Then, it by the [Well-Ordering Principle of #{\mathbb{Z}}](alg-0004), there is a minimum #{a_{0}} of the set. 
+  Since #{0<a_{0}<1}, using the multiplicative property of [ordered rings](alg-0006), #{0<a_{0}^2<a_{0}}. 
+  Considering that #{\mathbb{Z}} is closed under multiplication, #{a_{0}^2 \in A}, contradicting the assumption
+  that #{a_{0}} is the least element of #{A}. #{\blacksquare}}
+}

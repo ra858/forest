@@ -1,0 +1,7 @@
+\import{common}
+\title{Well-Ordering Principle for #{\mathbb{Z}}}
+\date{2026-06-29}
+\author{cascadeperidot}
+\taxon{Definition}
+\p{If #{A} is a nonempty subset of positive integers, then #{A} has a least element. In other words, there exists
+an element #{a_{0} \in A,} such that for all #{a \in A} ,#{a_{0} \leq a}.    }

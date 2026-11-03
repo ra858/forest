@@ -1,0 +1,10 @@
+\import{common}
+\title{todo}
+\date{2026-06-30}
+\author{cascadeperidot}
+\p{list of stuck todo problems}
+\transclude{set-0002}
+\p{write proof of schroder-bernstein}
+\transclude{dtt-0001}
+\p{read more of the dtt book}
+\p{}
