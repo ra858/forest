@@ -4,7 +4,7 @@
   <fr:frontmatter>
     <fr:authors>
       <fr:author>
-        <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
       </fr:author>
     </fr:authors>
     <fr:uri>https://ra858.github.io/forest/clearing/</fr:uri>
@@ -17,7 +17,9 @@
     <html:ul><html:li><fr:link href="../anls/index.xml" type="external">Analysis</fr:link></html:li>
   <html:li><fr:link href="../alg/index.xml" type="external">Algebra</fr:link></html:li>
   <html:li><fr:link href="../alg-lnal.tree" type="external">Linear Algebra</fr:link></html:li>
-  <html:li><fr:link href="../dtt.tree" type="external">Dependent Type Theory</fr:link></html:li></html:ul>
+  <html:li><fr:link href="/forest/theory/" title="Theory" uri="https://ra858.github.io/forest/theory/" display-uri="theory" type="local">Theory</fr:link></html:li>
+  <html:li><fr:link href="/forest/examples/" title="Examples" uri="https://ra858.github.io/forest/examples/" display-uri="examples" type="local">Examples</fr:link></html:li>
+  <html:li><fr:link href="/forest/problems/" title="Problems" uri="https://ra858.github.io/forest/problems/" display-uri="problems" type="local">Problems</fr:link></html:li></html:ul>
   </fr:mainmatter>
   <fr:backmatter>
     <fr:tree show-metadata="false" hidden-when-empty="true">
@@ -46,7 +48,1006 @@
         <fr:authors />
         <fr:title text="Related">Related</fr:title>
       </fr:frontmatter>
-      <fr:mainmatter />
+      <fr:mainmatter>
+        <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+          <fr:frontmatter>
+            <fr:authors>
+              <fr:author>
+                <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+              </fr:author>
+            </fr:authors>
+            <fr:date>
+              <fr:year>2026</fr:year>
+              <fr:month>11</fr:month>
+              <fr:day>16</fr:day>
+            </fr:date>
+            <fr:uri>https://ra858.github.io/forest/examples/</fr:uri>
+            <fr:display-uri>examples</fr:display-uri>
+            <fr:route>/forest/examples/</fr:route>
+            <fr:title text="Examples">Examples</fr:title>
+          </fr:frontmatter>
+          <fr:mainmatter>
+            <html:p>Worked examples. Each one links to the definitions and theorems it illustrates; follow the links, or look at a definition's Backlinks to see its examples.</html:p>
+          </fr:mainmatter>
+        </fr:tree>
+        <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+          <fr:frontmatter>
+            <fr:authors>
+              <fr:author>
+                <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+              </fr:author>
+            </fr:authors>
+            <fr:date>
+              <fr:year>2026</fr:year>
+              <fr:month>11</fr:month>
+              <fr:day>16</fr:day>
+            </fr:date>
+            <fr:uri>https://ra858.github.io/forest/problems/</fr:uri>
+            <fr:display-uri>problems</fr:display-uri>
+            <fr:route>/forest/problems/</fr:route>
+            <fr:title text="Problems">Problems</fr:title>
+          </fr:frontmatter>
+          <fr:mainmatter>
+            <html:p>Problems, collected automatically from every tree with taxon Problem.</html:p>
+            <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+              <fr:frontmatter>
+                <fr:authors>
+                  <fr:author>
+                    <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                  </fr:author>
+                </fr:authors>
+                <fr:date>
+                  <fr:year>2026</fr:year>
+                  <fr:month>11</fr:month>
+                  <fr:day>16</fr:day>
+                </fr:date>
+                <fr:uri>https://ra858.github.io/forest/anls-0007/</fr:uri>
+                <fr:display-uri>anls-0007</fr:display-uri>
+                <fr:route>/forest/anls-0007/</fr:route>
+                <fr:title text="continuous implies subset that maps to single point in \mathbb {R} is closed">continuous implies subset that maps to single point in <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex> is closed</fr:title>
+                <fr:taxon>Problem</fr:taxon>
+              </fr:frontmatter>
+              <fr:mainmatter><html:p>Let <fr:tex display="inline"><![CDATA[f]]></fr:tex> be a continuous map from metric space <fr:tex display="inline"><![CDATA[X]]></fr:tex> to <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex>. <fr:tex display="inline"><![CDATA[Z(p)]]></fr:tex>, the subset of <fr:tex display="inline"><![CDATA[X]]></fr:tex> which goes to <fr:tex display="inline"><![CDATA[0]]></fr:tex>, is closed.</html:p>
+  
+    
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>11</fr:month><fr:day>16</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+  <html:p />
+</fr:mainmatter></fr:tree>
+  
+</fr:mainmatter>
+            </fr:tree>
+          </fr:mainmatter>
+        </fr:tree>
+        <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+          <fr:frontmatter>
+            <fr:authors>
+              <fr:author>
+                <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+              </fr:author>
+            </fr:authors>
+            <fr:date>
+              <fr:year>2026</fr:year>
+              <fr:month>11</fr:month>
+              <fr:day>16</fr:day>
+            </fr:date>
+            <fr:uri>https://ra858.github.io/forest/theory/</fr:uri>
+            <fr:display-uri>theory</fr:display-uri>
+            <fr:route>/forest/theory/</fr:route>
+            <fr:title text="Theory">Theory</fr:title>
+          </fr:frontmatter>
+          <fr:mainmatter>
+            <html:p>Definitions and statements of the main results, collected automatically from every tree with the matching taxon.</html:p>
+            <fr:tree show-metadata="false">
+              <fr:frontmatter>
+                <fr:authors>
+                  <fr:author>
+                    <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                  </fr:author>
+                </fr:authors>
+                <fr:date>
+                  <fr:year>2026</fr:year>
+                  <fr:month>11</fr:month>
+                  <fr:day>16</fr:day>
+                </fr:date>
+                <fr:title text="Definitions">Definitions</fr:title>
+              </fr:frontmatter>
+              <fr:mainmatter>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>11</fr:month>
+                      <fr:day>16</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/anls-0008/</fr:uri>
+                    <fr:display-uri>anls-0008</fr:display-uri>
+                    <fr:route>/forest/anls-0008/</fr:route>
+                    <fr:title text="Completion of a metric space [1.3.E24]">Completion of a metric space [1.3.E24]</fr:title>
+                    <fr:taxon>Definition</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter><html:p>Construct the completion of a metric space <fr:tex display="inline"><![CDATA[X]]></fr:tex>.</html:p>
+  
+    
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>11</fr:month><fr:day>16</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+  <html:p />
+</fr:mainmatter></fr:tree>
+  
+</fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>7</fr:month>
+                      <fr:day>20</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/anls-0003/</fr:uri>
+                    <fr:display-uri>anls-0003</fr:display-uri>
+                    <fr:route>/forest/anls-0003/</fr:route>
+                    <fr:title text="Cauchy Sequence">Cauchy Sequence</fr:title>
+                    <fr:taxon>Definition</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter>
+                    <html:p>A rational sequence <fr:tex display="inline"><![CDATA[(a_{k})_{k \in  \mathbb {N}}]]></fr:tex> is called <html:em>Cauchy</html:em> if 
+<fr:tex display="inline"><![CDATA[ \forall  r \in   \mathbb {Q}]]></fr:tex> , <fr:tex display="inline"><![CDATA[ \exists  N \in  \mathbb {N}]]></fr:tex> such that if natural numbers <fr:tex display="inline"><![CDATA[n,m]]></fr:tex> satisfy 
+<fr:tex display="inline"><![CDATA[N \leq  n,m ]]></fr:tex>, <fr:tex display="inline"><![CDATA[|a_{n}-a_{m}| \leq  r]]></fr:tex>.
+</html:p>
+                  </fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>7</fr:month>
+                      <fr:day>20</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/anls-0004/</fr:uri>
+                    <fr:display-uri>anls-0004</fr:display-uri>
+                    <fr:route>/forest/anls-0004/</fr:route>
+                    <fr:title text="Convergent Sequence">Convergent Sequence</fr:title>
+                    <fr:taxon>Definition</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter>
+                    <html:p>A rational sequence <fr:tex display="inline"><![CDATA[(a_{k})_{k \in  \mathbb {N}}]]></fr:tex> is called <html:em>convergent</html:em> if there is some number
+<fr:tex display="inline"><![CDATA[a]]></fr:tex> so that  <fr:tex display="inline"><![CDATA[ \forall  r \in  \mathbb {R}]]></fr:tex>, <fr:tex display="inline"><![CDATA[ \exists  N \in  \mathbb {N}]]></fr:tex> such that 
+if <fr:tex display="inline"><![CDATA[k \geq  N]]></fr:tex>, <fr:tex display="inline"><![CDATA[|a_{k}-a| < r]]></fr:tex>.</html:p>
+                  </fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>7</fr:month>
+                      <fr:day>18</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/set-A006/</fr:uri>
+                    <fr:display-uri>set-A006</fr:display-uri>
+                    <fr:route>/forest/set-A006/</fr:route>
+                    <fr:title text="Axiom of Choice">Axiom of Choice</fr:title>
+                    <fr:taxon>Definition</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter>
+                    <html:p>The <html:strong>axiom of choice</html:strong> states that any set of nonempty sets has a choice function.</html:p>
+                  </fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>7</fr:month>
+                      <fr:day>3</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/set-B006/</fr:uri>
+                    <fr:display-uri>set-B006</fr:display-uri>
+                    <fr:route>/forest/set-B006/</fr:route>
+                    <fr:title text="Axiom of Countable Choice">Axiom of Countable Choice</fr:title>
+                    <fr:taxon>Definition</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter>
+                    <html:p>The <html:strong>axiom of countable choice</html:strong> states that any countable set of nonempty sets has a choice function. It is a weaker statement of the 
+<fr:link href="https://ra858.github.io/forest/set-A006.tree" type="external">Axiom of Choice</fr:link></html:p>
+                  </fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>7</fr:month>
+                      <fr:day>2</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/alg-B001/</fr:uri>
+                    <fr:display-uri>alg-B001</fr:display-uri>
+                    <fr:route>/forest/alg-B001/</fr:route>
+                    <fr:title text="Commutative Ring">Commutative Ring</fr:title>
+                    <fr:taxon>Definition</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter>
+                    <html:p>A set <fr:tex display="inline"><![CDATA[\mathbf {R}]]></fr:tex> is called a <html:strong><html:em>commutative ring</html:em></html:strong> if it satisfies the <fr:link href="/forest/alg-A001/" title="Rings" uri="https://ra858.github.io/forest/alg-A001/" display-uri="alg-A001" type="local">ring</fr:link> axioms and <fr:tex display="inline"><![CDATA[\cdot  ]]></fr:tex> is commutative:</html:p>
+                    <fr:tree show-metadata="false">
+                      <fr:frontmatter>
+                        <fr:authors>
+                          <fr:author>
+                            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                          </fr:author>
+                        </fr:authors>
+                        <fr:date>
+                          <fr:year>2026</fr:year>
+                          <fr:month>6</fr:month>
+                          <fr:day>30</fr:day>
+                        </fr:date>
+                        <fr:uri>https://ra858.github.io/forest/alg-A001/</fr:uri>
+                        <fr:display-uri>alg-A001</fr:display-uri>
+                        <fr:route>/forest/alg-A001/</fr:route>
+                        <fr:title text="Rings">Rings</fr:title>
+                        <fr:taxon>Definition</fr:taxon>
+                      </fr:frontmatter>
+                      <fr:mainmatter>
+                        <html:p>A set <fr:tex display="inline"><![CDATA[\mathbf {R}]]></fr:tex> equipped with the binary operations <fr:tex display="inline"><![CDATA[\cdot  , +]]></fr:tex> is called a <html:strong><html:em>ring</html:em></html:strong> if it satisfies the following:</html:p>
+                        <html:ol><html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a\cdot  b \in \mathbf {R}]]></fr:tex> <html:strong>(Closure in Multiplication)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a+b \in  \mathbf {R}]]></fr:tex> <html:strong>(Closure in Addition)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a \cdot  (b\cdot  c) = (a \cdot  b) \cdot  c]]></fr:tex> <html:strong>(Associativity of Multiplication)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a+(b+c) = (a+b)+c]]></fr:tex> <html:strong>(Associativity of Addition)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a + b = b + a]]></fr:tex> <html:strong>(Commutativity of Addition)</html:strong></html:li>
+  <html:li><fr:tex display="inline"><![CDATA[ \exists  1 \in  \mathbf {R} \mid  \forall  a \in  \mathbf {R}, a \cdot  1 = a]]></fr:tex> <html:strong>(Existence of Multiplicative Identity)</html:strong></html:li>
+  <html:li><fr:tex display="inline"><![CDATA[ \exists  0 \in  \mathbf {R} \mid  \forall  a \in  \mathbf {R}, a + 0 = a]]></fr:tex> <html:strong>(Existence of Additive Identity)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[ a \in  \mathbf {R}, \exists  -a \in  \mathbf {R}  \mid  (a)+(-a)=(-a)+(a)=0]]></fr:tex> <html:strong>(Existence of Additive Inverse)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a \cdot  (b+c)= a \cdot  b+ a \cdot  c]]></fr:tex> <html:strong>(Distributive Property)</html:strong></html:li></html:ol>
+                      </fr:mainmatter>
+                    </fr:tree>
+                    <html:ul>
+                      <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a \cdot  b = b \cdot  a]]></fr:tex> <html:strong>(Commutativity of Multiplication)</html:strong></html:li>
+                    </html:ul>
+                  </fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>7</fr:month>
+                      <fr:day>2</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/alg-D001/</fr:uri>
+                    <fr:display-uri>alg-D001</fr:display-uri>
+                    <fr:route>/forest/alg-D001/</fr:route>
+                    <fr:title text="Field">Field</fr:title>
+                    <fr:taxon>Definition</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter>
+                    <html:p>A <html:strong><html:em>field</html:em></html:strong> <fr:tex display="inline"><![CDATA[\mathbf {F}]]></fr:tex> is an <fr:link href="/forest/alg-C001/" title="Integral Domain" uri="https://ra858.github.io/forest/alg-C001/" display-uri="alg-C001" type="local">integral domain</fr:link> that also has a multiplicative inverse.</html:p>
+                    <fr:tree show-metadata="false">
+                      <fr:frontmatter>
+                        <fr:authors>
+                          <fr:author>
+                            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                          </fr:author>
+                        </fr:authors>
+                        <fr:date>
+                          <fr:year>2026</fr:year>
+                          <fr:month>7</fr:month>
+                          <fr:day>2</fr:day>
+                        </fr:date>
+                        <fr:uri>https://ra858.github.io/forest/alg-C001/</fr:uri>
+                        <fr:display-uri>alg-C001</fr:display-uri>
+                        <fr:route>/forest/alg-C001/</fr:route>
+                        <fr:title text="Integral Domain">Integral Domain</fr:title>
+                        <fr:taxon>Definition</fr:taxon>
+                      </fr:frontmatter>
+                      <fr:mainmatter>
+                        <html:p>An <html:strong><html:em>integral domain</html:em></html:strong> is a nonzero <fr:link href="/forest/alg-B001/" title="Commutative Ring" uri="https://ra858.github.io/forest/alg-B001/" display-uri="alg-B001" type="local">commutative ring</fr:link> where cancellation holds. </html:p>
+                        <fr:tree show-metadata="false">
+                          <fr:frontmatter>
+                            <fr:authors>
+                              <fr:author>
+                                <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                              </fr:author>
+                            </fr:authors>
+                            <fr:date>
+                              <fr:year>2026</fr:year>
+                              <fr:month>7</fr:month>
+                              <fr:day>2</fr:day>
+                            </fr:date>
+                            <fr:uri>https://ra858.github.io/forest/alg-B001/</fr:uri>
+                            <fr:display-uri>alg-B001</fr:display-uri>
+                            <fr:route>/forest/alg-B001/</fr:route>
+                            <fr:title text="Commutative Ring">Commutative Ring</fr:title>
+                            <fr:taxon>Definition</fr:taxon>
+                          </fr:frontmatter>
+                          <fr:mainmatter>
+                            <html:p>A set <fr:tex display="inline"><![CDATA[\mathbf {R}]]></fr:tex> is called a <html:strong><html:em>commutative ring</html:em></html:strong> if it satisfies the <fr:link href="/forest/alg-A001/" title="Rings" uri="https://ra858.github.io/forest/alg-A001/" display-uri="alg-A001" type="local">ring</fr:link> axioms and <fr:tex display="inline"><![CDATA[\cdot  ]]></fr:tex> is commutative:</html:p>
+                            <fr:tree show-metadata="false">
+                              <fr:frontmatter>
+                                <fr:authors>
+                                  <fr:author>
+                                    <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                                  </fr:author>
+                                </fr:authors>
+                                <fr:date>
+                                  <fr:year>2026</fr:year>
+                                  <fr:month>6</fr:month>
+                                  <fr:day>30</fr:day>
+                                </fr:date>
+                                <fr:uri>https://ra858.github.io/forest/alg-A001/</fr:uri>
+                                <fr:display-uri>alg-A001</fr:display-uri>
+                                <fr:route>/forest/alg-A001/</fr:route>
+                                <fr:title text="Rings">Rings</fr:title>
+                                <fr:taxon>Definition</fr:taxon>
+                              </fr:frontmatter>
+                              <fr:mainmatter>
+                                <html:p>A set <fr:tex display="inline"><![CDATA[\mathbf {R}]]></fr:tex> equipped with the binary operations <fr:tex display="inline"><![CDATA[\cdot  , +]]></fr:tex> is called a <html:strong><html:em>ring</html:em></html:strong> if it satisfies the following:</html:p>
+                                <html:ol><html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a\cdot  b \in \mathbf {R}]]></fr:tex> <html:strong>(Closure in Multiplication)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a+b \in  \mathbf {R}]]></fr:tex> <html:strong>(Closure in Addition)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a \cdot  (b\cdot  c) = (a \cdot  b) \cdot  c]]></fr:tex> <html:strong>(Associativity of Multiplication)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a+(b+c) = (a+b)+c]]></fr:tex> <html:strong>(Associativity of Addition)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a + b = b + a]]></fr:tex> <html:strong>(Commutativity of Addition)</html:strong></html:li>
+  <html:li><fr:tex display="inline"><![CDATA[ \exists  1 \in  \mathbf {R} \mid  \forall  a \in  \mathbf {R}, a \cdot  1 = a]]></fr:tex> <html:strong>(Existence of Multiplicative Identity)</html:strong></html:li>
+  <html:li><fr:tex display="inline"><![CDATA[ \exists  0 \in  \mathbf {R} \mid  \forall  a \in  \mathbf {R}, a + 0 = a]]></fr:tex> <html:strong>(Existence of Additive Identity)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[ a \in  \mathbf {R}, \exists  -a \in  \mathbf {R}  \mid  (a)+(-a)=(-a)+(a)=0]]></fr:tex> <html:strong>(Existence of Additive Inverse)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a \cdot  (b+c)= a \cdot  b+ a \cdot  c]]></fr:tex> <html:strong>(Distributive Property)</html:strong></html:li></html:ol>
+                              </fr:mainmatter>
+                            </fr:tree>
+                            <html:ul>
+                              <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a \cdot  b = b \cdot  a]]></fr:tex> <html:strong>(Commutativity of Multiplication)</html:strong></html:li>
+                            </html:ul>
+                          </fr:mainmatter>
+                        </fr:tree>
+                        <html:ul>
+                          <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}]]></fr:tex> with <fr:tex display="inline"><![CDATA[c \neq  0]]></fr:tex> and <fr:tex display="inline"><![CDATA[a \cdot  c = b \cdot  c,]]></fr:tex> then <fr:tex display="inline"><![CDATA[a=b]]></fr:tex><html:strong>(Cancellation)</html:strong></html:li>
+                        </html:ul>
+                        <html:p>Equivalent statements for cancellation:</html:p>
+                        <html:ul>
+                          <html:li>The product of any two nonzero elements is nonzero.</html:li>
+                        </html:ul>
+                      </fr:mainmatter>
+                    </fr:tree>
+                    <html:ul>
+                      <html:li>If <fr:tex display="inline"><![CDATA[\in  \mathbf {F}, \exists  a^{-1}]]></fr:tex> such that <fr:tex display="inline"><![CDATA[a \cdot  a^{-1} = 1]]></fr:tex></html:li>
+                    </html:ul>
+                  </fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>7</fr:month>
+                      <fr:day>2</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/alg-C001/</fr:uri>
+                    <fr:display-uri>alg-C001</fr:display-uri>
+                    <fr:route>/forest/alg-C001/</fr:route>
+                    <fr:title text="Integral Domain">Integral Domain</fr:title>
+                    <fr:taxon>Definition</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter>
+                    <html:p>An <html:strong><html:em>integral domain</html:em></html:strong> is a nonzero <fr:link href="/forest/alg-B001/" title="Commutative Ring" uri="https://ra858.github.io/forest/alg-B001/" display-uri="alg-B001" type="local">commutative ring</fr:link> where cancellation holds. </html:p>
+                    <fr:tree show-metadata="false">
+                      <fr:frontmatter>
+                        <fr:authors>
+                          <fr:author>
+                            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                          </fr:author>
+                        </fr:authors>
+                        <fr:date>
+                          <fr:year>2026</fr:year>
+                          <fr:month>7</fr:month>
+                          <fr:day>2</fr:day>
+                        </fr:date>
+                        <fr:uri>https://ra858.github.io/forest/alg-B001/</fr:uri>
+                        <fr:display-uri>alg-B001</fr:display-uri>
+                        <fr:route>/forest/alg-B001/</fr:route>
+                        <fr:title text="Commutative Ring">Commutative Ring</fr:title>
+                        <fr:taxon>Definition</fr:taxon>
+                      </fr:frontmatter>
+                      <fr:mainmatter>
+                        <html:p>A set <fr:tex display="inline"><![CDATA[\mathbf {R}]]></fr:tex> is called a <html:strong><html:em>commutative ring</html:em></html:strong> if it satisfies the <fr:link href="/forest/alg-A001/" title="Rings" uri="https://ra858.github.io/forest/alg-A001/" display-uri="alg-A001" type="local">ring</fr:link> axioms and <fr:tex display="inline"><![CDATA[\cdot  ]]></fr:tex> is commutative:</html:p>
+                        <fr:tree show-metadata="false">
+                          <fr:frontmatter>
+                            <fr:authors>
+                              <fr:author>
+                                <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                              </fr:author>
+                            </fr:authors>
+                            <fr:date>
+                              <fr:year>2026</fr:year>
+                              <fr:month>6</fr:month>
+                              <fr:day>30</fr:day>
+                            </fr:date>
+                            <fr:uri>https://ra858.github.io/forest/alg-A001/</fr:uri>
+                            <fr:display-uri>alg-A001</fr:display-uri>
+                            <fr:route>/forest/alg-A001/</fr:route>
+                            <fr:title text="Rings">Rings</fr:title>
+                            <fr:taxon>Definition</fr:taxon>
+                          </fr:frontmatter>
+                          <fr:mainmatter>
+                            <html:p>A set <fr:tex display="inline"><![CDATA[\mathbf {R}]]></fr:tex> equipped with the binary operations <fr:tex display="inline"><![CDATA[\cdot  , +]]></fr:tex> is called a <html:strong><html:em>ring</html:em></html:strong> if it satisfies the following:</html:p>
+                            <html:ol><html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a\cdot  b \in \mathbf {R}]]></fr:tex> <html:strong>(Closure in Multiplication)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a+b \in  \mathbf {R}]]></fr:tex> <html:strong>(Closure in Addition)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a \cdot  (b\cdot  c) = (a \cdot  b) \cdot  c]]></fr:tex> <html:strong>(Associativity of Multiplication)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a+(b+c) = (a+b)+c]]></fr:tex> <html:strong>(Associativity of Addition)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a + b = b + a]]></fr:tex> <html:strong>(Commutativity of Addition)</html:strong></html:li>
+  <html:li><fr:tex display="inline"><![CDATA[ \exists  1 \in  \mathbf {R} \mid  \forall  a \in  \mathbf {R}, a \cdot  1 = a]]></fr:tex> <html:strong>(Existence of Multiplicative Identity)</html:strong></html:li>
+  <html:li><fr:tex display="inline"><![CDATA[ \exists  0 \in  \mathbf {R} \mid  \forall  a \in  \mathbf {R}, a + 0 = a]]></fr:tex> <html:strong>(Existence of Additive Identity)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[ a \in  \mathbf {R}, \exists  -a \in  \mathbf {R}  \mid  (a)+(-a)=(-a)+(a)=0]]></fr:tex> <html:strong>(Existence of Additive Inverse)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a \cdot  (b+c)= a \cdot  b+ a \cdot  c]]></fr:tex> <html:strong>(Distributive Property)</html:strong></html:li></html:ol>
+                          </fr:mainmatter>
+                        </fr:tree>
+                        <html:ul>
+                          <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a \cdot  b = b \cdot  a]]></fr:tex> <html:strong>(Commutativity of Multiplication)</html:strong></html:li>
+                        </html:ul>
+                      </fr:mainmatter>
+                    </fr:tree>
+                    <html:ul>
+                      <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}]]></fr:tex> with <fr:tex display="inline"><![CDATA[c \neq  0]]></fr:tex> and <fr:tex display="inline"><![CDATA[a \cdot  c = b \cdot  c,]]></fr:tex> then <fr:tex display="inline"><![CDATA[a=b]]></fr:tex><html:strong>(Cancellation)</html:strong></html:li>
+                    </html:ul>
+                    <html:p>Equivalent statements for cancellation:</html:p>
+                    <html:ul>
+                      <html:li>The product of any two nonzero elements is nonzero.</html:li>
+                    </html:ul>
+                  </fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>7</fr:month>
+                      <fr:day>2</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/lnal-0001/</fr:uri>
+                    <fr:display-uri>lnal-0001</fr:display-uri>
+                    <fr:route>/forest/lnal-0001/</fr:route>
+                    <fr:title text="Vector Space">Vector Space</fr:title>
+                    <fr:taxon>Definition</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter>
+                    <html:p>A set <fr:tex display="inline"><![CDATA[V]]></fr:tex> along with scalar multiplication and addition operations is said to be a <html:strong><html:em>Vector Space</html:em></html:strong> if it 
+satisfies the following properties:</html:p>
+                    <html:p>*Vector Spaces can be thought of as an <html:strong>abelian group</html:strong>, combined with a <fr:link href="/forest/alg-D001/" title="Field" uri="https://ra858.github.io/forest/alg-D001/" display-uri="alg-D001" type="local">field</fr:link>. The addition
+operation is equivalent to the group operation, as it is commutative, and has an inverse and identity, while 
+scalar multiplication is the one that satisfies the field axioms. Distributivity between + and <fr:tex display="inline"><![CDATA[\cdot ]]></fr:tex> holds.</html:p>
+                  </fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>7</fr:month>
+                      <fr:day>1</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/set-0001/</fr:uri>
+                    <fr:display-uri>set-0001</fr:display-uri>
+                    <fr:route>/forest/set-0001/</fr:route>
+                    <fr:title text="Finite Set">Finite Set</fr:title>
+                    <fr:taxon>Definition</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter>
+                    <html:p>A set <fr:tex display="inline"><![CDATA[A]]></fr:tex> is called a <html:strong><html:em>finite set</html:em></html:strong> if there is a bijection between <fr:tex display="inline"><![CDATA[A]]></fr:tex> and some set <fr:tex display="inline"><![CDATA[\{1,2, \ldots  , n\}]]></fr:tex>, the set of all positive integers less than
+or equal to <fr:tex display="inline"><![CDATA[n]]></fr:tex>. In this case <fr:tex display="inline"><![CDATA[A]]></fr:tex> is said to have <fr:tex display="inline"><![CDATA[n]]></fr:tex> elements.</html:p>
+                  </fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>7</fr:month>
+                      <fr:day>1</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/alg-0006/</fr:uri>
+                    <fr:display-uri>alg-0006</fr:display-uri>
+                    <fr:route>/forest/alg-0006/</fr:route>
+                    <fr:title text="Ordered Ring">Ordered Ring</fr:title>
+                    <fr:taxon>Definition</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter>
+                    <html:p>We say that a ring <fr:tex display="inline"><![CDATA[R]]></fr:tex> is a <html:strong><html:em>ordered ring</html:em></html:strong> if its set is totally ordered and <fr:tex display="inline"><![CDATA[\cdot  , +]]></fr:tex> satisfies the following:</html:p>
+                    <fr:tree show-metadata="false">
+                      <fr:frontmatter>
+                        <fr:authors>
+                          <fr:author>
+                            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                          </fr:author>
+                        </fr:authors>
+                        <fr:date>
+                          <fr:year>2026</fr:year>
+                          <fr:month>6</fr:month>
+                          <fr:day>30</fr:day>
+                        </fr:date>
+                        <fr:uri>https://ra858.github.io/forest/alg-0003/</fr:uri>
+                        <fr:display-uri>alg-0003</fr:display-uri>
+                        <fr:route>/forest/alg-0003/</fr:route>
+                        <fr:title text="Rules of Ordering">Rules of Ordering</fr:title>
+                        <fr:taxon>Definition</fr:taxon>
+                      </fr:frontmatter>
+                      <fr:mainmatter>
+                        <html:p>We say that a set is <html:strong><html:em>totally ordered</html:em></html:strong> if the relation <fr:tex display="inline"><![CDATA[<]]></fr:tex> on the set <fr:tex display="inline"><![CDATA[A]]></fr:tex> satisfies the following properties:</html:p>
+                        <html:ul><html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbb {A},]]></fr:tex> then only one of the following holds: <fr:tex display="inline"><![CDATA[a<b, a=b, a>b]]></fr:tex> <html:strong>(Trichotomy)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbb {A}]]></fr:tex> with <fr:tex display="inline"><![CDATA[a<b, b<c]]></fr:tex>, then it follows that <fr:tex display="inline"><![CDATA[a<c]]></fr:tex>. <html:strong>(Transitivity)</html:strong></html:li></html:ul>
+                      </fr:mainmatter>
+                    </fr:tree>
+                    <html:ul><html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbb {A}]]></fr:tex> with <fr:tex display="inline"><![CDATA[a<b]]></fr:tex>, then <fr:tex display="inline"><![CDATA[a+c<b+c]]></fr:tex>. <html:strong>(Addition)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbb {A}, a<b]]></fr:tex> and <fr:tex display="inline"><![CDATA[c>0, a \cdot  c < b \cdot  c]]></fr:tex></html:li></html:ul>
+                  </fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>6</fr:month>
+                      <fr:day>30</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/alg-A001/</fr:uri>
+                    <fr:display-uri>alg-A001</fr:display-uri>
+                    <fr:route>/forest/alg-A001/</fr:route>
+                    <fr:title text="Rings">Rings</fr:title>
+                    <fr:taxon>Definition</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter>
+                    <html:p>A set <fr:tex display="inline"><![CDATA[\mathbf {R}]]></fr:tex> equipped with the binary operations <fr:tex display="inline"><![CDATA[\cdot  , +]]></fr:tex> is called a <html:strong><html:em>ring</html:em></html:strong> if it satisfies the following:</html:p>
+                    <html:ol><html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a\cdot  b \in \mathbf {R}]]></fr:tex> <html:strong>(Closure in Multiplication)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a+b \in  \mathbf {R}]]></fr:tex> <html:strong>(Closure in Addition)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a \cdot  (b\cdot  c) = (a \cdot  b) \cdot  c]]></fr:tex> <html:strong>(Associativity of Multiplication)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a+(b+c) = (a+b)+c]]></fr:tex> <html:strong>(Associativity of Addition)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbf {R}, a + b = b + a]]></fr:tex> <html:strong>(Commutativity of Addition)</html:strong></html:li>
+  <html:li><fr:tex display="inline"><![CDATA[ \exists  1 \in  \mathbf {R} \mid  \forall  a \in  \mathbf {R}, a \cdot  1 = a]]></fr:tex> <html:strong>(Existence of Multiplicative Identity)</html:strong></html:li>
+  <html:li><fr:tex display="inline"><![CDATA[ \exists  0 \in  \mathbf {R} \mid  \forall  a \in  \mathbf {R}, a + 0 = a]]></fr:tex> <html:strong>(Existence of Additive Identity)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[ a \in  \mathbf {R}, \exists  -a \in  \mathbf {R}  \mid  (a)+(-a)=(-a)+(a)=0]]></fr:tex> <html:strong>(Existence of Additive Inverse)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbf {R}, a \cdot  (b+c)= a \cdot  b+ a \cdot  c]]></fr:tex> <html:strong>(Distributive Property)</html:strong></html:li></html:ol>
+                  </fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>6</fr:month>
+                      <fr:day>30</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/alg-0003/</fr:uri>
+                    <fr:display-uri>alg-0003</fr:display-uri>
+                    <fr:route>/forest/alg-0003/</fr:route>
+                    <fr:title text="Rules of Ordering">Rules of Ordering</fr:title>
+                    <fr:taxon>Definition</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter>
+                    <html:p>We say that a set is <html:strong><html:em>totally ordered</html:em></html:strong> if the relation <fr:tex display="inline"><![CDATA[<]]></fr:tex> on the set <fr:tex display="inline"><![CDATA[A]]></fr:tex> satisfies the following properties:</html:p>
+                    <html:ul><html:li>If <fr:tex display="inline"><![CDATA[a,b \in  \mathbb {A},]]></fr:tex> then only one of the following holds: <fr:tex display="inline"><![CDATA[a<b, a=b, a>b]]></fr:tex> <html:strong>(Trichotomy)</html:strong></html:li>
+  <html:li>If <fr:tex display="inline"><![CDATA[a,b,c \in  \mathbb {A}]]></fr:tex> with <fr:tex display="inline"><![CDATA[a<b, b<c]]></fr:tex>, then it follows that <fr:tex display="inline"><![CDATA[a<c]]></fr:tex>. <html:strong>(Transitivity)</html:strong></html:li></html:ul>
+                  </fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>6</fr:month>
+                      <fr:day>29</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/alg-0004/</fr:uri>
+                    <fr:display-uri>alg-0004</fr:display-uri>
+                    <fr:route>/forest/alg-0004/</fr:route>
+                    <fr:title text="Well-Ordering Principle for \mathbb {Z}">Well-Ordering Principle for <fr:tex display="inline"><![CDATA[\mathbb {Z}]]></fr:tex></fr:title>
+                    <fr:taxon>Definition</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter>
+                    <html:p>If <fr:tex display="inline"><![CDATA[A]]></fr:tex> is a nonempty subset of positive integers, then <fr:tex display="inline"><![CDATA[A]]></fr:tex> has a least element. In other words, there exists
+an element <fr:tex display="inline"><![CDATA[a_{0} \in  A,]]></fr:tex> such that for all <fr:tex display="inline"><![CDATA[a \in  A]]></fr:tex> ,<fr:tex display="inline"><![CDATA[a_{0} \leq  a]]></fr:tex>.    </html:p>
+                  </fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>6</fr:month>
+                      <fr:day>28</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/alg-0002/</fr:uri>
+                    <fr:display-uri>alg-0002</fr:display-uri>
+                    <fr:route>/forest/alg-0002/</fr:route>
+                    <fr:title text="Properties of \mathbb {Z}">Properties of <fr:tex display="inline"><![CDATA[\mathbb {Z}]]></fr:tex></fr:title>
+                    <fr:taxon>Definition</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter>
+                    <html:p>Rules that characterize operations in <fr:tex display="inline"><![CDATA[\mathbb {Z}]]></fr:tex>:</html:p>
+                    <html:p><fr:tex display="inline"><![CDATA[\mathbb {Z}]]></fr:tex> also follows the <fr:link href="../alg-0003/index.xml" type="external">Rules of Ordering</fr:link> and <fr:link href="../alg-0004/index.xml" type="external">Well-Ordering Principle</fr:link>.</html:p>
+                  </fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:uri>https://ra858.github.io/forest/anls-0001/</fr:uri>
+                    <fr:display-uri>anls-0001</fr:display-uri>
+                    <fr:route>/forest/anls-0001/</fr:route>
+                    <fr:title text="Least Upper Bound Principle">Least Upper Bound Principle</fr:title>
+                    <fr:taxon>Definition</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter>
+                    <html:p>The real numbers can be described as a set of numbers which satisfy </html:p>
+                  </fr:mainmatter>
+                </fr:tree>
+              </fr:mainmatter>
+            </fr:tree>
+            <fr:tree show-metadata="false">
+              <fr:frontmatter>
+                <fr:authors>
+                  <fr:author>
+                    <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                  </fr:author>
+                </fr:authors>
+                <fr:date>
+                  <fr:year>2026</fr:year>
+                  <fr:month>11</fr:month>
+                  <fr:day>16</fr:day>
+                </fr:date>
+                <fr:title text="Axioms">Axioms</fr:title>
+              </fr:frontmatter>
+              <fr:mainmatter />
+            </fr:tree>
+            <fr:tree show-metadata="false">
+              <fr:frontmatter>
+                <fr:authors>
+                  <fr:author>
+                    <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                  </fr:author>
+                </fr:authors>
+                <fr:date>
+                  <fr:year>2026</fr:year>
+                  <fr:month>11</fr:month>
+                  <fr:day>16</fr:day>
+                </fr:date>
+                <fr:title text="Theorems">Theorems</fr:title>
+              </fr:frontmatter>
+              <fr:mainmatter>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>7</fr:month>
+                      <fr:day>20</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/anls-0005/</fr:uri>
+                    <fr:display-uri>anls-0005</fr:display-uri>
+                    <fr:route>/forest/anls-0005/</fr:route>
+                    <fr:title text="Cauchy implies Bounded">Cauchy implies Bounded</fr:title>
+                    <fr:taxon>Theorem</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter><html:p><html:strong>If a rational sequence <fr:tex display="inline"><![CDATA[(a_{k})_{k \in   \mathbb {N}}]]></fr:tex> is <fr:link href="/forest/anls-0003/" title="Cauchy Sequence" uri="https://ra858.github.io/forest/anls-0003/" display-uri="anls-0003" type="local">Cauchy</fr:link>, then it is bounded.</html:strong></html:p>
+  
+    
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>20</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+  Since the sequence is cauchy, choose some finite <fr:tex display="inline"><![CDATA[r]]></fr:tex>. Then if <fr:tex display="inline"><![CDATA[N \leq  n,m]]></fr:tex>, it follows that <fr:tex display="inline"><![CDATA[a_{m}-a_{n} < r]]></fr:tex>.
+  Thus, if <fr:tex display="inline"><![CDATA[N \leq  k]]></fr:tex>, <fr:tex display="inline"><![CDATA[|a_{k}-a_{N}|<r]]></fr:tex>, and <fr:tex display="inline"><![CDATA[|a_{k}|-|a_{N}| \leq  |a_{k}-a_{N}|<r]]></fr:tex>, so <fr:tex display="inline"><![CDATA[|a_{k}| < |a_{N}|+r]]></fr:tex>. Thus, by taking the maximum of 
+  the finite number of entries up to <fr:tex display="inline"><![CDATA[a_{N}]]></fr:tex> and <fr:tex display="inline"><![CDATA[|a_{N}|+r]]></fr:tex>, we can see that the sequence is indeed bounded. <fr:tex display="inline"><![CDATA[\blacksquare ]]></fr:tex>
+</fr:mainmatter></fr:tree>
+  
+</fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>7</fr:month>
+                      <fr:day>20</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/anls-0006/</fr:uri>
+                    <fr:display-uri>anls-0006</fr:display-uri>
+                    <fr:route>/forest/anls-0006/</fr:route>
+                    <fr:title text="Product of Cauchy sequences is Cauchy">Product of Cauchy sequences is Cauchy</fr:title>
+                    <fr:taxon>Theorem</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter />
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>7</fr:month>
+                      <fr:day>18</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/anls-0002/</fr:uri>
+                    <fr:display-uri>anls-0002</fr:display-uri>
+                    <fr:route>/forest/anls-0002/</fr:route>
+                    <fr:title text="Archimedean Property of \mathbb {R}">Archimedean Property of <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex></fr:title>
+                    <fr:taxon>Theorem</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter><html:p> If <fr:tex display="inline"><![CDATA[a,b]]></fr:tex> are both positive real numbers, there must exist positive integer <fr:tex display="inline"><![CDATA[n]]></fr:tex> such that <fr:tex display="inline"><![CDATA[na>b]]></fr:tex>.</html:p>
+  
+    
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>18</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+  <html:p />
+</fr:mainmatter></fr:tree>
+  
+</fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>7</fr:month>
+                      <fr:day>2</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/alg-0007/</fr:uri>
+                    <fr:display-uri>alg-0007</fr:display-uri>
+                    <fr:route>/forest/alg-0007/</fr:route>
+                    <fr:title text="There are no integers between 0 and 1">There are no integers between <fr:tex display="inline"><![CDATA[0]]></fr:tex> and <fr:tex display="inline"><![CDATA[1]]></fr:tex></fr:title>
+                    <fr:taxon>Theorem</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter><html:p><html:strong>There are no integers between <fr:tex display="inline"><![CDATA[0]]></fr:tex> and <fr:tex display="inline"><![CDATA[1]]></fr:tex>.</html:strong></html:p>
+  
+    
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>2</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+  <html:p>For the sake of contradiction, assume that the set <fr:tex display="inline"><![CDATA[A= \{a \in  \mathbb {Z}  \mid  0<a<1 \}]]></fr:tex> is nonempty.
+  Then, it by the <fr:link href="/forest/alg-0004/" title="Well-Ordering Principle for \mathbb {Z}" uri="https://ra858.github.io/forest/alg-0004/" display-uri="alg-0004" type="local">Well-Ordering Principle of <fr:tex display="inline"><![CDATA[\mathbb {Z}]]></fr:tex></fr:link>, there is a minimum <fr:tex display="inline"><![CDATA[a_{0}]]></fr:tex> of the set. 
+  Since <fr:tex display="inline"><![CDATA[0<a_{0}<1]]></fr:tex>, using the multiplicative property of <fr:link href="/forest/alg-0006/" title="Ordered Ring" uri="https://ra858.github.io/forest/alg-0006/" display-uri="alg-0006" type="local">ordered rings</fr:link>, <fr:tex display="inline"><![CDATA[0<a_{0}^2<a_{0}]]></fr:tex>. 
+  Considering that <fr:tex display="inline"><![CDATA[\mathbb {Z}]]></fr:tex> is closed under multiplication, <fr:tex display="inline"><![CDATA[a_{0}^2 \in  A]]></fr:tex>, contradicting the assumption
+  that <fr:tex display="inline"><![CDATA[a_{0}]]></fr:tex> is the least element of <fr:tex display="inline"><![CDATA[A]]></fr:tex>. <fr:tex display="inline"><![CDATA[\blacksquare ]]></fr:tex></html:p>
+</fr:mainmatter></fr:tree>
+  
+</fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>7</fr:month>
+                      <fr:day>2</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/set-0003/</fr:uri>
+                    <fr:display-uri>set-0003</fr:display-uri>
+                    <fr:route>/forest/set-0003/</fr:route>
+                    <fr:title text="\mathbb {Q} is countable"><fr:tex display="inline"><![CDATA[\mathbb {Q}]]></fr:tex> is countable</fr:title>
+                    <fr:taxon>Theorem</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter><html:p><html:strong>There is a bijection between <fr:tex display="inline"><![CDATA[\mathbb {Q}]]></fr:tex> and <fr:tex display="inline"><![CDATA[\mathbb {N}]]></fr:tex>.</html:strong></html:p>
+  
+    
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>2</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+  <html:p>By <fr:link href="/forest/set-0002/" title="Schroeder-Bernstein Theorem" uri="https://ra858.github.io/forest/set-0002/" display-uri="set-0002" type="local">Schroeder-Bernstein</fr:link>, it suffices to prove that there are injections from
+  <fr:tex display="inline"><![CDATA[\mathbb {Q}]]></fr:tex> to <fr:tex display="inline"><![CDATA[\mathbb {N}]]></fr:tex> and <fr:tex display="inline"><![CDATA[\mathbb {N}]]></fr:tex> to <fr:tex display="inline"><![CDATA[\mathbb {Q}.]]></fr:tex></html:p>
+  <html:p>For the latter, there is the obvious injection <fr:tex display="block"><![CDATA[f(n)=n]]></fr:tex> For the former, <fr:tex display="block"><![CDATA[f(\frac {p}{q})= 2^{p}\cdot  3^{q} \cdot  5^{\phi (\frac {p}{q})}]]></fr:tex> where <fr:tex display="inline"><![CDATA[\frac {p}{q}]]></fr:tex> is the canonical
+  form, (defining <fr:tex display="inline"><![CDATA[\phi (p/q) = 0]]></fr:tex> if its input is negative and <fr:tex display="inline"><![CDATA[1]]></fr:tex> if positive,) makes an injection. <fr:tex display="inline"><![CDATA[\blacksquare ]]></fr:tex></html:p>
+  (note this also functions as a proof of <html:strong>The cartesian product of two countable sets is countable</html:strong>.)
+</fr:mainmatter></fr:tree>
+  
+
+  
+    
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>2</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+ <html:p>An alternate proof is equivalent to proving that a <fr:link href="https://ra858.github.io/forest/set-0004/" type="external">Union of countably many countable sets is countable</fr:link>.</html:p> 
+</fr:mainmatter></fr:tree>
+  
+</fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>7</fr:month>
+                      <fr:day>1</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/alg-0005/</fr:uri>
+                    <fr:display-uri>alg-0005</fr:display-uri>
+                    <fr:route>/forest/alg-0005/</fr:route>
+                    <fr:title text="Induction on \mathbb {N}">Induction on <fr:tex display="inline"><![CDATA[\mathbb {N}]]></fr:tex></fr:title>
+                    <fr:taxon>Theorem</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter><html:p><html:em>Let <fr:tex display="inline"><![CDATA[A]]></fr:tex> be a set of positive integers such that <fr:tex display="inline"><![CDATA[1 \in  A]]></fr:tex> and the property that <fr:tex display="inline"><![CDATA[k \in  A]]></fr:tex> implies  <fr:tex display="inline"><![CDATA[k+1 \in  A]]></fr:tex>. 
+Then <fr:tex display="inline"><![CDATA[A]]></fr:tex> is set of all positive integers.</html:em></html:p>
+  
+    
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>1</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter> 
+    <html:p>Let <fr:tex display="inline"><![CDATA[B =\{ n \in  \mathbb {N} \mid  n \notin  A \}]]></fr:tex>. Since <fr:tex display="inline"><![CDATA[B]]></fr:tex> is a subset of the positive integers, it also satisfies the Well-Ordering Principle.</html:p>
+    <fr:tree show-metadata="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>6</fr:month><fr:day>29</fr:day></fr:date><fr:uri>https://ra858.github.io/forest/alg-0004/</fr:uri><fr:display-uri>alg-0004</fr:display-uri><fr:route>/forest/alg-0004/</fr:route><fr:title text="Well-Ordering Principle for \mathbb {Z}">Well-Ordering Principle for <fr:tex display="inline"><![CDATA[\mathbb {Z}]]></fr:tex></fr:title><fr:taxon>Definition</fr:taxon></fr:frontmatter><fr:mainmatter><html:p>If <fr:tex display="inline"><![CDATA[A]]></fr:tex> is a nonempty subset of positive integers, then <fr:tex display="inline"><![CDATA[A]]></fr:tex> has a least element. In other words, there exists
+an element <fr:tex display="inline"><![CDATA[a_{0} \in  A,]]></fr:tex> such that for all <fr:tex display="inline"><![CDATA[a \in  A]]></fr:tex> ,<fr:tex display="inline"><![CDATA[a_{0} \leq  a]]></fr:tex>.    </html:p></fr:mainmatter></fr:tree>
+    <html:p>Let the least element of <fr:tex display="inline"><![CDATA[B]]></fr:tex> be denoted <fr:tex display="inline"><![CDATA[b_{0}]]></fr:tex>. By the definition of <fr:tex display="inline"><![CDATA[B]]></fr:tex>, <fr:tex display="inline"><![CDATA[b_{0} \notin  A]]></fr:tex>, but then <fr:tex display="inline"><![CDATA[b_{0}-1]]></fr:tex> also cannot be in <fr:tex display="inline"><![CDATA[A]]></fr:tex>, and since <fr:link href="/forest/alg-0007/" title="There are no integers between 0 and 1" uri="https://ra858.github.io/forest/alg-0007/" display-uri="alg-0007" type="local">1 is the smallest positive integer</fr:link>, <fr:tex display="inline"><![CDATA[b_{0}>1]]></fr:tex> and <fr:tex display="inline"><![CDATA[b_{0}-1 \in  \mathbb {N}]]></fr:tex>. 
+    Thus, <fr:tex display="inline"><![CDATA[b_{0}-1]]></fr:tex> is an element of <fr:tex display="inline"><![CDATA[B]]></fr:tex>. 
+    Since <fr:tex display="inline"><![CDATA[b_{0}-1 < b_{0}]]></fr:tex>, <fr:tex display="inline"><![CDATA[b_{0}]]></fr:tex> is not the least element of <fr:tex display="inline"><![CDATA[A]]></fr:tex>, which is a contradiction. Thus, <fr:tex display="inline"><![CDATA[B]]></fr:tex> must be the empty set, and <fr:tex display="inline"><![CDATA[A]]></fr:tex> is the entire set of positive integers. 
+    <fr:tex display="inline"><![CDATA[\blacksquare ]]></fr:tex></html:p>  
+  </fr:mainmatter></fr:tree>
+  
+</fr:mainmatter>
+                </fr:tree>
+                <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+                  <fr:frontmatter>
+                    <fr:authors>
+                      <fr:author>
+                        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                      </fr:author>
+                    </fr:authors>
+                    <fr:date>
+                      <fr:year>2026</fr:year>
+                      <fr:month>7</fr:month>
+                      <fr:day>1</fr:day>
+                    </fr:date>
+                    <fr:uri>https://ra858.github.io/forest/set-0002/</fr:uri>
+                    <fr:display-uri>set-0002</fr:display-uri>
+                    <fr:route>/forest/set-0002/</fr:route>
+                    <fr:title text="Schroeder-Bernstein Theorem">Schroeder-Bernstein Theorem</fr:title>
+                    <fr:taxon>Theorem</fr:taxon>
+                  </fr:frontmatter>
+                  <fr:mainmatter><html:p><html:em>If <fr:tex display="inline"><![CDATA[A]]></fr:tex> and <fr:tex display="inline"><![CDATA[B]]></fr:tex> are sets and if there exist injections <fr:tex display="inline"><![CDATA[f: A \rightarrow  B]]></fr:tex> and <fr:tex display="inline"><![CDATA[g: B \rightarrow  A]]></fr:tex>, then
+there exists a bijection between <fr:tex display="inline"><![CDATA[A]]></fr:tex> and <fr:tex display="inline"><![CDATA[B]]></fr:tex>. </html:em></html:p>
+  
+    
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>1</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+  <html:p />
+</fr:mainmatter></fr:tree>
+  
+</fr:mainmatter>
+                </fr:tree>
+              </fr:mainmatter>
+            </fr:tree>
+            <fr:tree show-metadata="false">
+              <fr:frontmatter>
+                <fr:authors>
+                  <fr:author>
+                    <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                  </fr:author>
+                </fr:authors>
+                <fr:date>
+                  <fr:year>2026</fr:year>
+                  <fr:month>11</fr:month>
+                  <fr:day>16</fr:day>
+                </fr:date>
+                <fr:title text="Lemmas">Lemmas</fr:title>
+              </fr:frontmatter>
+              <fr:mainmatter />
+            </fr:tree>
+            <fr:tree show-metadata="false">
+              <fr:frontmatter>
+                <fr:authors>
+                  <fr:author>
+                    <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                  </fr:author>
+                </fr:authors>
+                <fr:date>
+                  <fr:year>2026</fr:year>
+                  <fr:month>11</fr:month>
+                  <fr:day>16</fr:day>
+                </fr:date>
+                <fr:title text="Propositions">Propositions</fr:title>
+              </fr:frontmatter>
+              <fr:mainmatter />
+            </fr:tree>
+            <fr:tree show-metadata="false">
+              <fr:frontmatter>
+                <fr:authors>
+                  <fr:author>
+                    <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                  </fr:author>
+                </fr:authors>
+                <fr:date>
+                  <fr:year>2026</fr:year>
+                  <fr:month>11</fr:month>
+                  <fr:day>16</fr:day>
+                </fr:date>
+                <fr:title text="Corollaries">Corollaries</fr:title>
+              </fr:frontmatter>
+              <fr:mainmatter />
+            </fr:tree>
+            <fr:tree show-metadata="false">
+              <fr:frontmatter>
+                <fr:authors>
+                  <fr:author>
+                    <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                  </fr:author>
+                </fr:authors>
+                <fr:date>
+                  <fr:year>2026</fr:year>
+                  <fr:month>11</fr:month>
+                  <fr:day>16</fr:day>
+                </fr:date>
+                <fr:title text="Remarks">Remarks</fr:title>
+              </fr:frontmatter>
+              <fr:mainmatter />
+            </fr:tree>
+          </fr:mainmatter>
+        </fr:tree>
+      </fr:mainmatter>
     </fr:tree>
     <fr:tree show-metadata="false" hidden-when-empty="true">
       <fr:frontmatter>

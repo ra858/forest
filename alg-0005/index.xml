@@ -4,7 +4,7 @@
   <fr:frontmatter>
     <fr:authors>
       <fr:author>
-        <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
       </fr:author>
     </fr:authors>
     <fr:date>
@@ -22,9 +22,9 @@
 Then <fr:tex display="inline"><![CDATA[A]]></fr:tex> is set of all positive integers.</html:em></html:p>
   
     
-    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>1</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter> 
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>1</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter> 
     <html:p>Let <fr:tex display="inline"><![CDATA[B =\{ n \in  \mathbb {N} \mid  n \notin  A \}]]></fr:tex>. Since <fr:tex display="inline"><![CDATA[B]]></fr:tex> is a subset of the positive integers, it also satisfies the Well-Ordering Principle.</html:p>
-    <fr:tree show-metadata="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>6</fr:month><fr:day>29</fr:day></fr:date><fr:uri>https://ra858.github.io/forest/alg-0004/</fr:uri><fr:display-uri>alg-0004</fr:display-uri><fr:route>/forest/alg-0004/</fr:route><fr:title text="Well-Ordering Principle for \mathbb {Z}">Well-Ordering Principle for <fr:tex display="inline"><![CDATA[\mathbb {Z}]]></fr:tex></fr:title><fr:taxon>Definition</fr:taxon></fr:frontmatter><fr:mainmatter><html:p>If <fr:tex display="inline"><![CDATA[A]]></fr:tex> is a nonempty subset of positive integers, then <fr:tex display="inline"><![CDATA[A]]></fr:tex> has a least element. In other words, there exists
+    <fr:tree show-metadata="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>6</fr:month><fr:day>29</fr:day></fr:date><fr:uri>https://ra858.github.io/forest/alg-0004/</fr:uri><fr:display-uri>alg-0004</fr:display-uri><fr:route>/forest/alg-0004/</fr:route><fr:title text="Well-Ordering Principle for \mathbb {Z}">Well-Ordering Principle for <fr:tex display="inline"><![CDATA[\mathbb {Z}]]></fr:tex></fr:title><fr:taxon>Definition</fr:taxon></fr:frontmatter><fr:mainmatter><html:p>If <fr:tex display="inline"><![CDATA[A]]></fr:tex> is a nonempty subset of positive integers, then <fr:tex display="inline"><![CDATA[A]]></fr:tex> has a least element. In other words, there exists
 an element <fr:tex display="inline"><![CDATA[a_{0} \in  A,]]></fr:tex> such that for all <fr:tex display="inline"><![CDATA[a \in  A]]></fr:tex> ,<fr:tex display="inline"><![CDATA[a_{0} \leq  a]]></fr:tex>.    </html:p></fr:mainmatter></fr:tree>
     <html:p>Let the least element of <fr:tex display="inline"><![CDATA[B]]></fr:tex> be denoted <fr:tex display="inline"><![CDATA[b_{0}]]></fr:tex>. By the definition of <fr:tex display="inline"><![CDATA[B]]></fr:tex>, <fr:tex display="inline"><![CDATA[b_{0} \notin  A]]></fr:tex>, but then <fr:tex display="inline"><![CDATA[b_{0}-1]]></fr:tex> also cannot be in <fr:tex display="inline"><![CDATA[A]]></fr:tex>, and since <fr:link href="/forest/alg-0007/" title="There are no integers between 0 and 1" uri="https://ra858.github.io/forest/alg-0007/" display-uri="alg-0007" type="local">1 is the smallest positive integer</fr:link>, <fr:tex display="inline"><![CDATA[b_{0}>1]]></fr:tex> and <fr:tex display="inline"><![CDATA[b_{0}-1 \in  \mathbb {N}]]></fr:tex>. 
     Thus, <fr:tex display="inline"><![CDATA[b_{0}-1]]></fr:tex> is an element of <fr:tex display="inline"><![CDATA[B]]></fr:tex>. 
@@ -65,7 +65,7 @@ an element <fr:tex display="inline"><![CDATA[a_{0} \in  A,]]></fr:tex> such that
           <fr:frontmatter>
             <fr:authors>
               <fr:author>
-                <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+                <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
               </fr:author>
             </fr:authors>
             <fr:date>
@@ -82,7 +82,7 @@ an element <fr:tex display="inline"><![CDATA[a_{0} \in  A,]]></fr:tex> such that
           <fr:mainmatter><html:p><html:strong>There are no integers between <fr:tex display="inline"><![CDATA[0]]></fr:tex> and <fr:tex display="inline"><![CDATA[1]]></fr:tex>.</html:strong></html:p>
   
     
-    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>2</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>2</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
   <html:p>For the sake of contradiction, assume that the set <fr:tex display="inline"><![CDATA[A= \{a \in  \mathbb {Z}  \mid  0<a<1 \}]]></fr:tex> is nonempty.
   Then, it by the <fr:link href="/forest/alg-0004/" title="Well-Ordering Principle for \mathbb {Z}" uri="https://ra858.github.io/forest/alg-0004/" display-uri="alg-0004" type="local">Well-Ordering Principle of <fr:tex display="inline"><![CDATA[\mathbb {Z}]]></fr:tex></fr:link>, there is a minimum <fr:tex display="inline"><![CDATA[a_{0}]]></fr:tex> of the set. 
   Since <fr:tex display="inline"><![CDATA[0<a_{0}<1]]></fr:tex>, using the multiplicative property of <fr:link href="/forest/alg-0006/" title="Ordered Ring" uri="https://ra858.github.io/forest/alg-0006/" display-uri="alg-0006" type="local">ordered rings</fr:link>, <fr:tex display="inline"><![CDATA[0<a_{0}^2<a_{0}]]></fr:tex>. 

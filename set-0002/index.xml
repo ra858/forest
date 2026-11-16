@@ -4,7 +4,7 @@
   <fr:frontmatter>
     <fr:authors>
       <fr:author>
-        <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
       </fr:author>
     </fr:authors>
     <fr:date>
@@ -22,7 +22,7 @@
 there exists a bijection between <fr:tex display="inline"><![CDATA[A]]></fr:tex> and <fr:tex display="inline"><![CDATA[B]]></fr:tex>. </html:em></html:p>
   
     
-    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>1</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>1</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
   <html:p />
 </fr:mainmatter></fr:tree>
   
@@ -45,7 +45,7 @@ there exists a bijection between <fr:tex display="inline"><![CDATA[A]]></fr:tex>
           <fr:frontmatter>
             <fr:authors>
               <fr:author>
-                <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+                <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
               </fr:author>
             </fr:authors>
             <fr:date>
@@ -64,7 +64,7 @@ there exists a bijection between <fr:tex display="inline"><![CDATA[A]]></fr:tex>
               <fr:frontmatter>
                 <fr:authors>
                   <fr:author>
-                    <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+                    <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
                   </fr:author>
                 </fr:authors>
                 <fr:date>
@@ -82,33 +82,13 @@ there exists a bijection between <fr:tex display="inline"><![CDATA[A]]></fr:tex>
 there exists a bijection between <fr:tex display="inline"><![CDATA[A]]></fr:tex> and <fr:tex display="inline"><![CDATA[B]]></fr:tex>. </html:em></html:p>
   
     
-    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>1</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>1</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
   <html:p />
 </fr:mainmatter></fr:tree>
   
 </fr:mainmatter>
             </fr:tree>
             <html:p>write proof of schroder-bernstein</html:p>
-            <fr:tree show-metadata="false">
-              <fr:frontmatter>
-                <fr:authors>
-                  <fr:author>
-                    <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
-                  </fr:author>
-                </fr:authors>
-                <fr:date>
-                  <fr:year>2026</fr:year>
-                  <fr:month>6</fr:month>
-                  <fr:day>28</fr:day>
-                </fr:date>
-                <fr:uri>https://ra858.github.io/forest/dtt-0001/</fr:uri>
-                <fr:display-uri>dtt-0001</fr:display-uri>
-                <fr:route>/forest/dtt-0001/</fr:route>
-                <fr:title text="Dependent Type Theory notes">Dependent Type Theory notes</fr:title>
-                <fr:taxon>Definition</fr:taxon>
-              </fr:frontmatter>
-              <fr:mainmatter />
-            </fr:tree>
             <html:p>read more of the dtt book</html:p>
             <html:p />
           </fr:mainmatter>
@@ -125,7 +105,7 @@ there exists a bijection between <fr:tex display="inline"><![CDATA[A]]></fr:tex>
           <fr:frontmatter>
             <fr:authors>
               <fr:author>
-                <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+                <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
               </fr:author>
             </fr:authors>
             <fr:date>
@@ -142,7 +122,7 @@ there exists a bijection between <fr:tex display="inline"><![CDATA[A]]></fr:tex>
           <fr:mainmatter><html:p><html:strong>There is a bijection between <fr:tex display="inline"><![CDATA[\mathbb {Q}]]></fr:tex> and <fr:tex display="inline"><![CDATA[\mathbb {N}]]></fr:tex>.</html:strong></html:p>
   
     
-    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>2</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>2</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
   <html:p>By <fr:link href="/forest/set-0002/" title="Schroeder-Bernstein Theorem" uri="https://ra858.github.io/forest/set-0002/" display-uri="set-0002" type="local">Schroeder-Bernstein</fr:link>, it suffices to prove that there are injections from
   <fr:tex display="inline"><![CDATA[\mathbb {Q}]]></fr:tex> to <fr:tex display="inline"><![CDATA[\mathbb {N}]]></fr:tex> and <fr:tex display="inline"><![CDATA[\mathbb {N}]]></fr:tex> to <fr:tex display="inline"><![CDATA[\mathbb {Q}.]]></fr:tex></html:p>
   <html:p>For the latter, there is the obvious injection <fr:tex display="block"><![CDATA[f(n)=n]]></fr:tex> For the former, <fr:tex display="block"><![CDATA[f(\frac {p}{q})= 2^{p}\cdot  3^{q} \cdot  5^{\phi (\frac {p}{q})}]]></fr:tex> where <fr:tex display="inline"><![CDATA[\frac {p}{q}]]></fr:tex> is the canonical
@@ -153,8 +133,8 @@ there exists a bijection between <fr:tex display="inline"><![CDATA[A]]></fr:tex>
 
   
     
-    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>2</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
- <html:p>An alternate proof is equivalent to proving that a <fr:link href="/forest/set-0004/" title="Countable union of countable sets is countable" uri="https://ra858.github.io/forest/set-0004/" display-uri="set-0004" type="local">Union of countably many countable sets is countable</fr:link>.</html:p> 
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>2</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+ <html:p>An alternate proof is equivalent to proving that a <fr:link href="https://ra858.github.io/forest/set-0004/" type="external">Union of countably many countable sets is countable</fr:link>.</html:p> 
 </fr:mainmatter></fr:tree>
   
 </fr:mainmatter>

@@ -4,21 +4,28 @@
   <fr:frontmatter>
     <fr:authors>
       <fr:author>
-        <fr:link href="/forest/cascadeperidot/" title="cascadeperidot" uri="https://ra858.github.io/forest/cascadeperidot/" display-uri="cascadeperidot" type="local">cascadeperidot</fr:link>
+        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
       </fr:author>
     </fr:authors>
     <fr:date>
       <fr:year>2026</fr:year>
-      <fr:month>7</fr:month>
-      <fr:day>2</fr:day>
+      <fr:month>11</fr:month>
+      <fr:day>16</fr:day>
     </fr:date>
-    <fr:uri>https://ra858.github.io/forest/dtt-0002/</fr:uri>
-    <fr:display-uri>dtt-0002</fr:display-uri>
-    <fr:route>/forest/dtt-0002/</fr:route>
-    <fr:title text="" />
-    <fr:taxon>Definition</fr:taxon>
+    <fr:uri>https://ra858.github.io/forest/anls-0009/</fr:uri>
+    <fr:display-uri>anls-0009</fr:display-uri>
+    <fr:route>/forest/anls-0009/</fr:route>
+    <fr:title text="cont mapping of compact is compact [1.4.14]">cont mapping of compact is compact [1.4.14]</fr:title>
+    <fr:taxon>thm</fr:taxon>
   </fr:frontmatter>
-  <fr:mainmatter />
+  <fr:mainmatter><html:p>Let <fr:tex display="inline"><![CDATA[f]]></fr:tex> be a continuous mapping from compact metric space <fr:tex display="inline"><![CDATA[X]]></fr:tex> into metric space <fr:tex display="inline"><![CDATA[Y]]></fr:tex>. Then <fr:tex display="inline"><![CDATA[f(X)]]></fr:tex> is compact.</html:p>
+  
+    
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>11</fr:month><fr:day>16</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+
+  </fr:mainmatter></fr:tree>
+  
+<html:p>The extremal value theorem is a corollary when <fr:tex display="inline"><![CDATA[X]]></fr:tex> and <fr:tex display="inline"><![CDATA[Y]]></fr:tex> are both the reals.</html:p></fr:mainmatter>
   <fr:backmatter>
     <fr:tree show-metadata="false" hidden-when-empty="true">
       <fr:frontmatter>

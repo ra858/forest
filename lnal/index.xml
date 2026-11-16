@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/forest/default.xsl"?>
+<fr:tree xmlns:fr="http://www.forester-notes.org" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:xml="http://www.w3.org/XML/1998/namespace" root="false" base-url="/forest/">
+  <fr:frontmatter>
+    <fr:authors>
+      <fr:author>
+        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+      </fr:author>
+    </fr:authors>
+    <fr:date>
+      <fr:year>2026</fr:year>
+      <fr:month>11</fr:month>
+      <fr:day>16</fr:day>
+    </fr:date>
+    <fr:uri>https://ra858.github.io/forest/lnal/</fr:uri>
+    <fr:display-uri>lnal</fr:display-uri>
+    <fr:route>/forest/lnal/</fr:route>
+    <fr:title text="Linear Algebra">Linear Algebra</fr:title>
+    <fr:taxon />
+  </fr:frontmatter>
+  <fr:mainmatter>
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+      <fr:frontmatter>
+        <fr:authors>
+          <fr:author>
+            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+          </fr:author>
+        </fr:authors>
+        <fr:date>
+          <fr:year>2026</fr:year>
+          <fr:month>7</fr:month>
+          <fr:day>2</fr:day>
+        </fr:date>
+        <fr:uri>https://ra858.github.io/forest/lnal-0001/</fr:uri>
+        <fr:display-uri>lnal-0001</fr:display-uri>
+        <fr:route>/forest/lnal-0001/</fr:route>
+        <fr:title text="Vector Space">Vector Space</fr:title>
+        <fr:taxon>Definition</fr:taxon>
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <html:p>A set <fr:tex display="inline"><![CDATA[V]]></fr:tex> along with scalar multiplication and addition operations is said to be a <html:strong><html:em>Vector Space</html:em></html:strong> if it 
+satisfies the following properties:</html:p>
+        <html:p>*Vector Spaces can be thought of as an <html:strong>abelian group</html:strong>, combined with a <fr:link href="/forest/alg-D001/" title="Field" uri="https://ra858.github.io/forest/alg-D001/" display-uri="alg-D001" type="local">field</fr:link>. The addition
+operation is equivalent to the group operation, as it is commutative, and has an inverse and identity, while 
+scalar multiplication is the one that satisfies the field axioms. Distributivity between + and <fr:tex display="inline"><![CDATA[\cdot ]]></fr:tex> holds.</html:p>
+      </fr:mainmatter>
+    </fr:tree>
+  </fr:mainmatter>
+  <fr:backmatter>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="References">References</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Context">Context</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Backlinks">Backlinks</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Related">Related</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Contributions">Contributions</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+  </fr:backmatter>
+</fr:tree>
