@@ -16,7 +16,7 @@
     <fr:display-uri>anls-0009</fr:display-uri>
     <fr:route>/forest/anls-0009/</fr:route>
     <fr:title text="cont mapping of compact is compact [1.4.14]">cont mapping of compact is compact [1.4.14]</fr:title>
-    <fr:taxon>thm</fr:taxon>
+    <fr:taxon>Theorem</fr:taxon>
   </fr:frontmatter>
   <fr:mainmatter><html:p>Let <fr:tex display="inline"><![CDATA[f]]></fr:tex> be a continuous mapping from compact metric space <fr:tex display="inline"><![CDATA[X]]></fr:tex> into metric space <fr:tex display="inline"><![CDATA[Y]]></fr:tex>. Then <fr:tex display="inline"><![CDATA[f(X)]]></fr:tex> is compact.</html:p>
   

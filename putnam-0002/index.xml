@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/forest/default.xsl"?>
+<fr:tree xmlns:fr="http://www.forester-notes.org" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:xml="http://www.w3.org/XML/1998/namespace" root="false" base-url="/forest/">
+  <fr:frontmatter>
+    <fr:authors>
+      <fr:author>
+        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+      </fr:author>
+    </fr:authors>
+    <fr:date>
+      <fr:year>2026</fr:year>
+      <fr:month>11</fr:month>
+      <fr:day>25</fr:day>
+    </fr:date>
+    <fr:uri>https://ra858.github.io/forest/putnam-0002/</fr:uri>
+    <fr:display-uri>putnam-0002</fr:display-uri>
+    <fr:route>/forest/putnam-0002/</fr:route>
+    <fr:title text="putnam2025A1">putnam2025A1</fr:title>
+    <fr:taxon>Problem</fr:taxon>
+  </fr:frontmatter>
+  <fr:mainmatter><html:p>Let <fr:tex display="inline"><![CDATA[m_{0}]]></fr:tex> and <fr:tex display="inline"><![CDATA[n_{0}]]></fr:tex> be positive integers. Define relatively prime <fr:tex display="inline"><![CDATA[m_{k+1}, n_{k+1}]]></fr:tex> as the integers such that 
+<fr:tex display="block"><![CDATA[\frac {m_{k+1}}{n_{k+1}}= \frac {2m_{k}+1}{2n_{k}+1}]]></fr:tex>
+Show that all but finitely many <fr:tex display="inline"><![CDATA[2m_{k}+1,2n_{k}+1]]></fr:tex> pairs are relatively prime.</html:p>
+  
+    
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>11</fr:month><fr:day>25</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+  
+</fr:mainmatter></fr:tree>
+  
+</fr:mainmatter>
+  <fr:backmatter>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="References">References</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Context">Context</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Backlinks">Backlinks</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Related">Related</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Contributions">Contributions</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+  </fr:backmatter>
+</fr:tree>

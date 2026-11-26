@@ -9,17 +9,17 @@
     </fr:authors>
     <fr:date>
       <fr:year>2026</fr:year>
-      <fr:month>7</fr:month>
+      <fr:month>11</fr:month>
       <fr:day>18</fr:day>
     </fr:date>
-    <fr:uri>https://ra858.github.io/forest/set-A006/</fr:uri>
-    <fr:display-uri>set-A006</fr:display-uri>
-    <fr:route>/forest/set-A006/</fr:route>
-    <fr:title text="Axiom of Choice">Axiom of Choice</fr:title>
-    <fr:taxon>Definition</fr:taxon>
+    <fr:uri>https://ra858.github.io/forest/lnal-0004/</fr:uri>
+    <fr:display-uri>lnal-0004</fr:display-uri>
+    <fr:route>/forest/lnal-0004/</fr:route>
+    <fr:title text="diagonalizable operators simul. diag iff they commute">diagonalizable operators simul. diag iff they commute</fr:title>
+    <fr:taxon />
   </fr:frontmatter>
   <fr:mainmatter>
-    <html:p>The <html:strong>axiom of choice</html:strong> states that any set of nonempty sets has a choice function.</html:p>
+    <html:p>diagonalizable operators simultaneously diagonalizable iff they commute</html:p>
   </fr:mainmatter>
   <fr:backmatter>
     <fr:tree show-metadata="false" hidden-when-empty="true">

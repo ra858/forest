@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/forest/default.xsl"?>
+<fr:tree xmlns:fr="http://www.forester-notes.org" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:xml="http://www.w3.org/XML/1998/namespace" root="false" base-url="/forest/">
+  <fr:frontmatter>
+    <fr:authors>
+      <fr:author>
+        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+      </fr:author>
+    </fr:authors>
+    <fr:date>
+      <fr:year>2026</fr:year>
+      <fr:month>11</fr:month>
+      <fr:day>20</fr:day>
+    </fr:date>
+    <fr:uri>https://ra858.github.io/forest/anls-000K/</fr:uri>
+    <fr:display-uri>anls-000K</fr:display-uri>
+    <fr:route>/forest/anls-000K/</fr:route>
+    <fr:title text="continuous extension">continuous extension</fr:title>
+    <fr:taxon>Definition</fr:taxon>
+  </fr:frontmatter>
+  <fr:mainmatter>
+    <html:p>A function <fr:tex display="inline"><![CDATA[g: X \to  X^{'}]]></fr:tex> is called a continuous extension of <fr:tex display="inline"><![CDATA[f: E \subset  X \to  X^{'}]]></fr:tex> from <fr:tex display="inline"><![CDATA[E]]></fr:tex> to <fr:tex display="inline"><![CDATA[X]]></fr:tex> if <fr:tex display="inline"><![CDATA[f(x)=g(x) \forall  x \in  E]]></fr:tex>, and g is continuous on <fr:tex display="inline"><![CDATA[X]]></fr:tex>. </html:p>
+  </fr:mainmatter>
+  <fr:backmatter>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="References">References</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Context">Context</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Backlinks">Backlinks</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+          <fr:frontmatter>
+            <fr:authors>
+              <fr:author>
+                <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+              </fr:author>
+            </fr:authors>
+            <fr:date>
+              <fr:year>2026</fr:year>
+              <fr:month>11</fr:month>
+              <fr:day>20</fr:day>
+            </fr:date>
+            <fr:uri>https://ra858.github.io/forest/anls-000L/</fr:uri>
+            <fr:display-uri>anls-000L</fr:display-uri>
+            <fr:route>/forest/anls-000L/</fr:route>
+            <fr:title text="cts extension to [0,1] &lt;=&gt; uniform cts on \lparen  0,1 \rbrack ">cts extension to <fr:tex display="inline"><![CDATA[[0,1]]]></fr:tex> &lt;=&gt; uniform cts on <fr:tex display="inline"><![CDATA[\lparen  0,1 \rbrack ]]></fr:tex></fr:title>
+            <fr:taxon>Problem</fr:taxon>
+          </fr:frontmatter>
+          <fr:mainmatter><html:p>Assume <fr:tex display="inline"><![CDATA[f: \lparen  0,1 \rbrack  \to  \mathbb {R}]]></fr:tex> is continuous. Then <fr:tex display="inline"><![CDATA[f]]></fr:tex> <fr:link href="/forest/anls-000I/" title="uniform continuity" uri="https://ra858.github.io/forest/anls-000I/" display-uri="anls-000I" type="local">uniformly continuous</fr:link> on <fr:tex display="inline"><![CDATA[ \lparen  0,1 \rbrack ]]></fr:tex> &lt;=&gt; <fr:tex display="inline"><![CDATA[\exists ]]></fr:tex> <fr:link href="/forest/anls-000K/" title="continuous extension" uri="https://ra858.github.io/forest/anls-000K/" display-uri="anls-000K" type="local">continuous extension</fr:link> <fr:tex display="inline"><![CDATA[g]]></fr:tex> to <fr:tex display="inline"><![CDATA[[0,1]]]></fr:tex></html:p>
+  
+    
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>11</fr:month><fr:day>20</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+<html:p><fr:tex display="inline"><![CDATA[\leftarrow :]]></fr:tex> <fr:tex display="inline"><![CDATA[[0,1]]]></fr:tex> is compact, so by <fr:link href="/forest/anls-000H/" title="cts mapping from compact set is uniformly cts" uri="https://ra858.github.io/forest/anls-000H/" display-uri="anls-000H" type="local">cts mapping from compact set is uniformly cts</fr:link>, the continuous extension <fr:tex display="inline"><![CDATA[g]]></fr:tex> is uniformly continuous on <fr:tex display="inline"><![CDATA[[0,1]]]></fr:tex>, so the reistriction <fr:tex display="inline"><![CDATA[f]]></fr:tex> to <fr:tex display="inline"><![CDATA[\lparen  0,1 \rbrack ]]></fr:tex> should be uniformly continuous as well.
+</html:p>
+
+<html:p><fr:tex display="inline"><![CDATA[\rightarrow :]]></fr:tex> By <fr:link href="/forest/anls-000J/" title="uni cts function from \mathbb {R} to \mathbb {R} on bounded set is bounded [1.4.E8]" uri="https://ra858.github.io/forest/anls-000J/" display-uri="anls-000J" type="local">uni cts function from <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex> to <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex> on bounded set is bounded [1.4.E8]</fr:link>, we have that <fr:tex display="inline"><![CDATA[f]]></fr:tex> is bounded on <fr:tex display="inline"><![CDATA[\lparen  0,1 \rbrack ]]></fr:tex>. Recall that any sequence has a monotone subsequence, and since <fr:link href="/forest/anls-000M/" title="monotone convergence theorem in \mathbb {R}" uri="https://ra858.github.io/forest/anls-000M/" display-uri="anls-000M" type="local">any monotone bounded sequence is convergent in <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex></fr:link>, any sequence in the image of <fr:tex display="inline"><![CDATA[f]]></fr:tex> has a convergent subsequence. Of the sequences in the image of <fr:tex display="inline"><![CDATA[f]]></fr:tex>, we are only interested in the ones that are of the form <fr:tex display="inline"><![CDATA[f(\{x_{n}\})]]></fr:tex>, where <fr:tex display="inline"><![CDATA[\{x_{n}\} \rightarrow  0]]></fr:tex>. If we can prove that these have to be <fr:link href="/forest/anls-0003/" title="Cauchy Sequence" uri="https://ra858.github.io/forest/anls-0003/" display-uri="anls-0003" type="local">cauchy</fr:link>, then we know that the whole sequence converges. To show this, note that since <fr:tex display="inline"><![CDATA[\{x_{n}\}]]></fr:tex> is convergent, it is cauchy. Uniform continuity says that applying the function to a cauchy sequences gives a cauchy sequence, so we are done. 
+  For some specific sequence <fr:tex display="inline"><![CDATA[\{x_{n}\} \rightarrow  0]]></fr:tex>, we now know the function on this sequence converges to some <fr:tex display="inline"><![CDATA[L_{x_{n}}]]></fr:tex>, so we can set <fr:tex display="inline"><![CDATA[g(0)=L_{x_{n}}]]></fr:tex>, and now even if we allow arbitrarily many <fr:tex display="inline"><![CDATA[0]]></fr:tex>'s to be part of the sequence <fr:tex display="inline"><![CDATA[\{x_{n}\}]]></fr:tex>, it is still convergent to the same limit. But here, the limit is dependent on our sequence. We have to show that it is independent, because we can only set <fr:tex display="inline"><![CDATA[g(0)]]></fr:tex> to be one value. To do this, assume <fr:tex display="inline"><![CDATA[\{x_{n}\}]]></fr:tex> and <fr:tex display="inline"><![CDATA[\{y_{n}\}]]></fr:tex> both go to <fr:tex display="inline"><![CDATA[0]]></fr:tex> but their function sequence goes to <fr:tex display="inline"><![CDATA[L_{x}]]></fr:tex> and <fr:tex display="inline"><![CDATA[L_{y}]]></fr:tex>. Now consider the sequence <fr:tex display="inline"><![CDATA[\{z_{n}\}=\{x_{1},y_{1},x_{2} \ldots  \}]]></fr:tex>. This also goes to zero, so its function sequence is convergent, and since <fr:tex display="inline"><![CDATA[L_{x}]]></fr:tex> and <fr:tex display="inline"><![CDATA[L_{y}]]></fr:tex> are limits of its subsequences, they must be the same. Let <fr:tex display="inline"><![CDATA[g(0)]]></fr:tex> be this limit, and we are done. 
+
+</html:p>
+</fr:mainmatter></fr:tree>
+  
+<html:p>Does this work even if the range is not <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex>?</html:p></fr:mainmatter>
+        </fr:tree>
+      </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Related">Related</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Contributions">Contributions</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+  </fr:backmatter>
+</fr:tree>

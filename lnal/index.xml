@@ -28,6 +28,50 @@
         </fr:authors>
         <fr:date>
           <fr:year>2026</fr:year>
+          <fr:month>11</fr:month>
+          <fr:day>18</fr:day>
+        </fr:date>
+        <fr:uri>https://ra858.github.io/forest/lnal-0004/</fr:uri>
+        <fr:display-uri>lnal-0004</fr:display-uri>
+        <fr:route>/forest/lnal-0004/</fr:route>
+        <fr:title text="diagonalizable operators simul. diag iff they commute">diagonalizable operators simul. diag iff they commute</fr:title>
+        <fr:taxon />
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <html:p>diagonalizable operators simultaneously diagonalizable iff they commute</html:p>
+      </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+      <fr:frontmatter>
+        <fr:authors>
+          <fr:author>
+            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+          </fr:author>
+        </fr:authors>
+        <fr:date>
+          <fr:year>2026</fr:year>
+          <fr:month>11</fr:month>
+          <fr:day>17</fr:day>
+        </fr:date>
+        <fr:uri>https://ra858.github.io/forest/lnal-0003/</fr:uri>
+        <fr:display-uri>lnal-0003</fr:display-uri>
+        <fr:route>/forest/lnal-0003/</fr:route>
+        <fr:title text="Real Spectral Theorem [2.8.4.4]">Real Spectral Theorem [2.8.4.4]</fr:title>
+        <fr:taxon>Theorem</fr:taxon>
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <html:p>Let <fr:tex display="inline"><![CDATA[A: V\to  V ]]></fr:tex> be an operator on a finite dimensional real vector space <fr:tex display="inline"><![CDATA[V]]></fr:tex> with positive definite scalar product. Then <fr:tex display="inline"><![CDATA[V]]></fr:tex> has an orthonormal basis consisting of eigenvectors of <fr:tex display="inline"><![CDATA[A]]></fr:tex> iff <fr:tex display="inline"><![CDATA[A]]></fr:tex> is symmetric with respect to the scalar product.</html:p>
+      </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+      <fr:frontmatter>
+        <fr:authors>
+          <fr:author>
+            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+          </fr:author>
+        </fr:authors>
+        <fr:date>
+          <fr:year>2026</fr:year>
           <fr:month>7</fr:month>
           <fr:day>2</fr:day>
         </fr:date>

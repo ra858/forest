@@ -18,24 +18,7 @@
     <fr:title text="Analysis Notes">Analysis Notes</fr:title>
   </fr:frontmatter>
   <fr:mainmatter>
-    <fr:tree show-metadata="false">
-      <fr:frontmatter>
-        <fr:authors>
-          <fr:author>
-            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
-          </fr:author>
-        </fr:authors>
-        <fr:uri>https://ra858.github.io/forest/anls-0001/</fr:uri>
-        <fr:display-uri>anls-0001</fr:display-uri>
-        <fr:route>/forest/anls-0001/</fr:route>
-        <fr:title text="Least Upper Bound Principle">Least Upper Bound Principle</fr:title>
-        <fr:taxon>Definition</fr:taxon>
-      </fr:frontmatter>
-      <fr:mainmatter>
-        <html:p>The real numbers can be described as a set of numbers which satisfy </html:p>
-      </fr:mainmatter>
-    </fr:tree>
-    <fr:tree show-metadata="false">
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
       <fr:frontmatter>
         <fr:authors>
           <fr:author>
@@ -44,25 +27,25 @@
         </fr:authors>
         <fr:date>
           <fr:year>2026</fr:year>
-          <fr:month>7</fr:month>
-          <fr:day>18</fr:day>
+          <fr:month>11</fr:month>
+          <fr:day>22</fr:day>
         </fr:date>
-        <fr:uri>https://ra858.github.io/forest/anls-0002/</fr:uri>
-        <fr:display-uri>anls-0002</fr:display-uri>
-        <fr:route>/forest/anls-0002/</fr:route>
-        <fr:title text="Archimedean Property of \mathbb {R}">Archimedean Property of <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex></fr:title>
-        <fr:taxon>Theorem</fr:taxon>
+        <fr:uri>https://ra858.github.io/forest/anls-000O/</fr:uri>
+        <fr:display-uri>anls-000O</fr:display-uri>
+        <fr:route>/forest/anls-000O/</fr:route>
+        <fr:title text="open cover of cpt space has uniform epsilon ball in one of them at every point">open cover of cpt space has uniform epsilon ball in one of them at every point</fr:title>
+        <fr:taxon>Problem</fr:taxon>
       </fr:frontmatter>
-      <fr:mainmatter><html:p> If <fr:tex display="inline"><![CDATA[a,b]]></fr:tex> are both positive real numbers, there must exist positive integer <fr:tex display="inline"><![CDATA[n]]></fr:tex> such that <fr:tex display="inline"><![CDATA[na>b]]></fr:tex>.</html:p>
+      <fr:mainmatter><html:p>Let <fr:tex display="inline"><![CDATA[X]]></fr:tex> be a compact metric space and <fr:tex display="inline"><![CDATA[\{U_{\alpha }\}_{\alpha  \in  A}]]></fr:tex> be an open cover of <fr:tex display="inline"><![CDATA[X]]></fr:tex>. Then <fr:tex display="inline"><![CDATA[\exists  \epsilon >0 ]]></fr:tex> such that <fr:tex display="inline"><![CDATA[\forall  x \in  X]]></fr:tex>, <fr:tex display="inline"><![CDATA[B(x,\epsilon ) \subset  U_{\alpha _{x}}]]></fr:tex>.</html:p>
   
     
-    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>18</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
-  <html:p />
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>11</fr:month><fr:day>22</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>For ease of notation, assume <fr:tex display="inline"><![CDATA[A]]></fr:tex> is finite. For each <fr:tex display="inline"><![CDATA[x \in  X]]></fr:tex>, <fr:tex display="inline"><![CDATA[\exists  \epsilon _{x,i}]]></fr:tex> so that <fr:tex display="inline"><![CDATA[B(x,\epsilon _{x,i}) \subset  U_{i}]]></fr:tex>. Let <fr:tex display="inline"><![CDATA[\epsilon ^{'}_{x}]]></fr:tex> denote the maximum of these. Take <fr:tex display="inline"><![CDATA[\epsilon =\inf \{\epsilon ^{'}_{x}\}]]></fr:tex>. It suffices to show <fr:tex display="inline"><![CDATA[\epsilon ]]></fr:tex> is nonzero.
+
 </fr:mainmatter></fr:tree>
   
 </fr:mainmatter>
     </fr:tree>
-    <fr:tree show-metadata="false">
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
       <fr:frontmatter>
         <fr:authors>
           <fr:author>
@@ -71,23 +54,76 @@
         </fr:authors>
         <fr:date>
           <fr:year>2026</fr:year>
-          <fr:month>7</fr:month>
-          <fr:day>20</fr:day>
+          <fr:month>11</fr:month>
+          <fr:day>21</fr:day>
         </fr:date>
-        <fr:uri>https://ra858.github.io/forest/anls-0003/</fr:uri>
-        <fr:display-uri>anls-0003</fr:display-uri>
-        <fr:route>/forest/anls-0003/</fr:route>
-        <fr:title text="Cauchy Sequence">Cauchy Sequence</fr:title>
+        <fr:uri>https://ra858.github.io/forest/anls-000N/</fr:uri>
+        <fr:display-uri>anls-000N</fr:display-uri>
+        <fr:route>/forest/anls-000N/</fr:route>
+        <fr:title text="lim sup">lim sup</fr:title>
         <fr:taxon>Definition</fr:taxon>
       </fr:frontmatter>
       <fr:mainmatter>
-        <html:p>A rational sequence <fr:tex display="inline"><![CDATA[(a_{k})_{k \in  \mathbb {N}}]]></fr:tex> is called <html:em>Cauchy</html:em> if 
-<fr:tex display="inline"><![CDATA[ \forall  r \in   \mathbb {Q}]]></fr:tex> , <fr:tex display="inline"><![CDATA[ \exists  N \in  \mathbb {N}]]></fr:tex> such that if natural numbers <fr:tex display="inline"><![CDATA[n,m]]></fr:tex> satisfy 
-<fr:tex display="inline"><![CDATA[N \leq  n,m ]]></fr:tex>, <fr:tex display="inline"><![CDATA[|a_{n}-a_{m}| \leq  r]]></fr:tex>.
+        <html:p>lim sup</html:p>
+        <html:p>what sort of operations can you do with these? what inequalities hold?</html:p>
+      </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+      <fr:frontmatter>
+        <fr:authors>
+          <fr:author>
+            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+          </fr:author>
+        </fr:authors>
+        <fr:date>
+          <fr:year>2026</fr:year>
+          <fr:month>11</fr:month>
+          <fr:day>20</fr:day>
+        </fr:date>
+        <fr:uri>https://ra858.github.io/forest/anls-000K/</fr:uri>
+        <fr:display-uri>anls-000K</fr:display-uri>
+        <fr:route>/forest/anls-000K/</fr:route>
+        <fr:title text="continuous extension">continuous extension</fr:title>
+        <fr:taxon>Definition</fr:taxon>
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <html:p>A function <fr:tex display="inline"><![CDATA[g: X \to  X^{'}]]></fr:tex> is called a continuous extension of <fr:tex display="inline"><![CDATA[f: E \subset  X \to  X^{'}]]></fr:tex> from <fr:tex display="inline"><![CDATA[E]]></fr:tex> to <fr:tex display="inline"><![CDATA[X]]></fr:tex> if <fr:tex display="inline"><![CDATA[f(x)=g(x) \forall  x \in  E]]></fr:tex>, and g is continuous on <fr:tex display="inline"><![CDATA[X]]></fr:tex>. </html:p>
+      </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+      <fr:frontmatter>
+        <fr:authors>
+          <fr:author>
+            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+          </fr:author>
+        </fr:authors>
+        <fr:date>
+          <fr:year>2026</fr:year>
+          <fr:month>11</fr:month>
+          <fr:day>20</fr:day>
+        </fr:date>
+        <fr:uri>https://ra858.github.io/forest/anls-000L/</fr:uri>
+        <fr:display-uri>anls-000L</fr:display-uri>
+        <fr:route>/forest/anls-000L/</fr:route>
+        <fr:title text="cts extension to [0,1] &lt;=&gt; uniform cts on \lparen  0,1 \rbrack ">cts extension to <fr:tex display="inline"><![CDATA[[0,1]]]></fr:tex> &lt;=&gt; uniform cts on <fr:tex display="inline"><![CDATA[\lparen  0,1 \rbrack ]]></fr:tex></fr:title>
+        <fr:taxon>Problem</fr:taxon>
+      </fr:frontmatter>
+      <fr:mainmatter><html:p>Assume <fr:tex display="inline"><![CDATA[f: \lparen  0,1 \rbrack  \to  \mathbb {R}]]></fr:tex> is continuous. Then <fr:tex display="inline"><![CDATA[f]]></fr:tex> <fr:link href="/forest/anls-000I/" title="uniform continuity" uri="https://ra858.github.io/forest/anls-000I/" display-uri="anls-000I" type="local">uniformly continuous</fr:link> on <fr:tex display="inline"><![CDATA[ \lparen  0,1 \rbrack ]]></fr:tex> &lt;=&gt; <fr:tex display="inline"><![CDATA[\exists ]]></fr:tex> <fr:link href="/forest/anls-000K/" title="continuous extension" uri="https://ra858.github.io/forest/anls-000K/" display-uri="anls-000K" type="local">continuous extension</fr:link> <fr:tex display="inline"><![CDATA[g]]></fr:tex> to <fr:tex display="inline"><![CDATA[[0,1]]]></fr:tex></html:p>
+  
+    
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>11</fr:month><fr:day>20</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+<html:p><fr:tex display="inline"><![CDATA[\leftarrow :]]></fr:tex> <fr:tex display="inline"><![CDATA[[0,1]]]></fr:tex> is compact, so by <fr:link href="/forest/anls-000H/" title="cts mapping from compact set is uniformly cts" uri="https://ra858.github.io/forest/anls-000H/" display-uri="anls-000H" type="local">cts mapping from compact set is uniformly cts</fr:link>, the continuous extension <fr:tex display="inline"><![CDATA[g]]></fr:tex> is uniformly continuous on <fr:tex display="inline"><![CDATA[[0,1]]]></fr:tex>, so the reistriction <fr:tex display="inline"><![CDATA[f]]></fr:tex> to <fr:tex display="inline"><![CDATA[\lparen  0,1 \rbrack ]]></fr:tex> should be uniformly continuous as well.
 </html:p>
-      </fr:mainmatter>
+
+<html:p><fr:tex display="inline"><![CDATA[\rightarrow :]]></fr:tex> By <fr:link href="/forest/anls-000J/" title="uni cts function from \mathbb {R} to \mathbb {R} on bounded set is bounded [1.4.E8]" uri="https://ra858.github.io/forest/anls-000J/" display-uri="anls-000J" type="local">uni cts function from <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex> to <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex> on bounded set is bounded [1.4.E8]</fr:link>, we have that <fr:tex display="inline"><![CDATA[f]]></fr:tex> is bounded on <fr:tex display="inline"><![CDATA[\lparen  0,1 \rbrack ]]></fr:tex>. Recall that any sequence has a monotone subsequence, and since <fr:link href="/forest/anls-000M/" title="monotone convergence theorem in \mathbb {R}" uri="https://ra858.github.io/forest/anls-000M/" display-uri="anls-000M" type="local">any monotone bounded sequence is convergent in <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex></fr:link>, any sequence in the image of <fr:tex display="inline"><![CDATA[f]]></fr:tex> has a convergent subsequence. Of the sequences in the image of <fr:tex display="inline"><![CDATA[f]]></fr:tex>, we are only interested in the ones that are of the form <fr:tex display="inline"><![CDATA[f(\{x_{n}\})]]></fr:tex>, where <fr:tex display="inline"><![CDATA[\{x_{n}\} \rightarrow  0]]></fr:tex>. If we can prove that these have to be <fr:link href="/forest/anls-0003/" title="Cauchy Sequence" uri="https://ra858.github.io/forest/anls-0003/" display-uri="anls-0003" type="local">cauchy</fr:link>, then we know that the whole sequence converges. To show this, note that since <fr:tex display="inline"><![CDATA[\{x_{n}\}]]></fr:tex> is convergent, it is cauchy. Uniform continuity says that applying the function to a cauchy sequences gives a cauchy sequence, so we are done. 
+  For some specific sequence <fr:tex display="inline"><![CDATA[\{x_{n}\} \rightarrow  0]]></fr:tex>, we now know the function on this sequence converges to some <fr:tex display="inline"><![CDATA[L_{x_{n}}]]></fr:tex>, so we can set <fr:tex display="inline"><![CDATA[g(0)=L_{x_{n}}]]></fr:tex>, and now even if we allow arbitrarily many <fr:tex display="inline"><![CDATA[0]]></fr:tex>'s to be part of the sequence <fr:tex display="inline"><![CDATA[\{x_{n}\}]]></fr:tex>, it is still convergent to the same limit. But here, the limit is dependent on our sequence. We have to show that it is independent, because we can only set <fr:tex display="inline"><![CDATA[g(0)]]></fr:tex> to be one value. To do this, assume <fr:tex display="inline"><![CDATA[\{x_{n}\}]]></fr:tex> and <fr:tex display="inline"><![CDATA[\{y_{n}\}]]></fr:tex> both go to <fr:tex display="inline"><![CDATA[0]]></fr:tex> but their function sequence goes to <fr:tex display="inline"><![CDATA[L_{x}]]></fr:tex> and <fr:tex display="inline"><![CDATA[L_{y}]]></fr:tex>. Now consider the sequence <fr:tex display="inline"><![CDATA[\{z_{n}\}=\{x_{1},y_{1},x_{2} \ldots  \}]]></fr:tex>. This also goes to zero, so its function sequence is convergent, and since <fr:tex display="inline"><![CDATA[L_{x}]]></fr:tex> and <fr:tex display="inline"><![CDATA[L_{y}]]></fr:tex> are limits of its subsequences, they must be the same. Let <fr:tex display="inline"><![CDATA[g(0)]]></fr:tex> be this limit, and we are done. 
+
+</html:p>
+</fr:mainmatter></fr:tree>
+  
+<html:p>Does this work even if the range is not <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex>?</html:p></fr:mainmatter>
     </fr:tree>
-    <fr:tree show-metadata="false">
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
       <fr:frontmatter>
         <fr:authors>
           <fr:author>
@@ -96,22 +132,113 @@
         </fr:authors>
         <fr:date>
           <fr:year>2026</fr:year>
-          <fr:month>7</fr:month>
+          <fr:month>11</fr:month>
           <fr:day>20</fr:day>
         </fr:date>
-        <fr:uri>https://ra858.github.io/forest/anls-0004/</fr:uri>
-        <fr:display-uri>anls-0004</fr:display-uri>
-        <fr:route>/forest/anls-0004/</fr:route>
-        <fr:title text="Convergent Sequence">Convergent Sequence</fr:title>
+        <fr:uri>https://ra858.github.io/forest/anls-000M/</fr:uri>
+        <fr:display-uri>anls-000M</fr:display-uri>
+        <fr:route>/forest/anls-000M/</fr:route>
+        <fr:title text="monotone convergence theorem in \mathbb {R}">monotone convergence theorem in <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex></fr:title>
+        <fr:taxon />
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <html:p>montone convergence theorem</html:p>
+      </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+      <fr:frontmatter>
+        <fr:authors>
+          <fr:author>
+            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+          </fr:author>
+        </fr:authors>
+        <fr:date>
+          <fr:year>2026</fr:year>
+          <fr:month>11</fr:month>
+          <fr:day>20</fr:day>
+        </fr:date>
+        <fr:uri>https://ra858.github.io/forest/anls-000J/</fr:uri>
+        <fr:display-uri>anls-000J</fr:display-uri>
+        <fr:route>/forest/anls-000J/</fr:route>
+        <fr:title text="uni cts function from \mathbb {R} to \mathbb {R} on bounded set is bounded [1.4.E8]">uni cts function from <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex> to <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex> on bounded set is bounded [1.4.E8]</fr:title>
+        <fr:taxon>Problem</fr:taxon>
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <html:p><fr:tex display="inline"><![CDATA[f]]></fr:tex> is defined on <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex>, so since <fr:tex display="inline"><![CDATA[E]]></fr:tex> is bounded let <fr:tex display="inline"><![CDATA[\alpha =\sup  E]]></fr:tex>, <fr:tex display="inline"><![CDATA[\beta =\inf  E]]></fr:tex>. By uniform continuity of <fr:tex display="inline"><![CDATA[f]]></fr:tex>, <fr:tex display="inline"><![CDATA[\forall  \epsilon >0]]></fr:tex> <fr:tex display="inline"><![CDATA[\exists  \delta >0]]></fr:tex> such that if <fr:tex display="inline"><![CDATA[d(x,y)<\delta ]]></fr:tex>, <fr:tex display="inline"><![CDATA[d(f(x), f(y))<\epsilon ]]></fr:tex>. Get <fr:tex display="inline"><![CDATA[\delta ]]></fr:tex> when <fr:tex display="inline"><![CDATA[\epsilon =1]]></fr:tex>. By archimedean principle of the reals, <fr:tex display="inline"><![CDATA[\exists  n \in  \mathbb {N}]]></fr:tex> such that <fr:tex display="inline"><![CDATA[\frac {\beta -\alpha }{\delta }\leq  n]]></fr:tex>. So the graph of the function is inside finitely many rectangles of width <fr:tex display="inline"><![CDATA[2\delta ]]></fr:tex> and height <fr:tex display="inline"><![CDATA[2]]></fr:tex>, stacked so that the left side of the next one starts where the right side of the last one ends. We define the rectangles with centers at <fr:tex display="inline"><![CDATA[(\alpha ,\lim \limits _{x\to  \alpha } f(x))]]></fr:tex> and <fr:tex display="inline"><![CDATA[(\beta ,\lim \limits _{x\to  \beta } f(x))]]></fr:tex> first because the endpoints can be tricky. the insides are not tricky.
+In the <fr:tex display="inline"><![CDATA[k-]]></fr:tex>th rectangle, the value of the function is bounded by <fr:tex display="inline"><![CDATA[\left | f(x) \right | < \left | f(\alpha +k \cdot \delta )+1 \right |]]></fr:tex> Since there are finitely many of these bounds,
+we can just take the maximum of these and say the function is bounded. sorry for being informal but otherwise this will be too ANNoying to write out.
+</html:p>
+        <html:p>If <fr:tex display="inline"><![CDATA[E]]></fr:tex> is not bounded, the uniformly continuous function <fr:tex display="inline"><![CDATA[f(x)=x]]></fr:tex> is a counterexample.</html:p>
+      </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+      <fr:frontmatter>
+        <fr:authors>
+          <fr:author>
+            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+          </fr:author>
+        </fr:authors>
+        <fr:date>
+          <fr:year>2026</fr:year>
+          <fr:month>11</fr:month>
+          <fr:day>20</fr:day>
+        </fr:date>
+        <fr:uri>https://ra858.github.io/forest/anls-000I/</fr:uri>
+        <fr:display-uri>anls-000I</fr:display-uri>
+        <fr:route>/forest/anls-000I/</fr:route>
+        <fr:title text="uniform continuity">uniform continuity</fr:title>
         <fr:taxon>Definition</fr:taxon>
       </fr:frontmatter>
       <fr:mainmatter>
-        <html:p>A rational sequence <fr:tex display="inline"><![CDATA[(a_{k})_{k \in  \mathbb {N}}]]></fr:tex> is called <html:em>convergent</html:em> if there is some number
-<fr:tex display="inline"><![CDATA[a]]></fr:tex> so that  <fr:tex display="inline"><![CDATA[ \forall  r \in  \mathbb {R}]]></fr:tex>, <fr:tex display="inline"><![CDATA[ \exists  N \in  \mathbb {N}]]></fr:tex> such that 
-if <fr:tex display="inline"><![CDATA[k \geq  N]]></fr:tex>, <fr:tex display="inline"><![CDATA[|a_{k}-a| < r]]></fr:tex>.</html:p>
+        <html:p>There are two definitions I know. One is the standard one and the other one is with diameters, but very similar.</html:p>
+        <fr:tree show-metadata="false">
+          <fr:frontmatter>
+            <fr:authors>
+              <fr:author>
+                <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+              </fr:author>
+            </fr:authors>
+            <fr:date>
+              <fr:year>2026</fr:year>
+              <fr:month>11</fr:month>
+              <fr:day>20</fr:day>
+            </fr:date>
+            <fr:title text="standard definition">standard definition</fr:title>
+          </fr:frontmatter>
+          <fr:mainmatter>
+            <html:p>Let <fr:tex display="inline"><![CDATA[f: X\to  X^{'}]]></fr:tex> be a mapping between metric spaces. If <fr:tex display="inline"><![CDATA[f]]></fr:tex> is <html:em>uniformly continuous</html:em> if <fr:tex display="inline"><![CDATA[\forall  \epsilon >0,]]></fr:tex> <fr:tex display="inline"><![CDATA[\exists  \delta >0]]></fr:tex> such
+that if <fr:tex display="inline"><![CDATA[d(x,p)<\delta ]]></fr:tex> for any <fr:tex display="inline"><![CDATA[x,p \in  X]]></fr:tex>, <fr:tex display="inline"><![CDATA[d(f(x),f(p))<\epsilon ]]></fr:tex>. The difference between this and standard continuity is that <fr:tex display="inline"><![CDATA[\delta ]]></fr:tex> does not have to depend on the
+points that we choose. That is why we do not speak of a function being uniformly continuous at some point, unlike regular continuity.</html:p>
+          </fr:mainmatter>
+        </fr:tree>
+        <fr:tree show-metadata="false">
+          <fr:frontmatter>
+            <fr:authors>
+              <fr:author>
+                <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+              </fr:author>
+            </fr:authors>
+            <fr:date>
+              <fr:year>2026</fr:year>
+              <fr:month>11</fr:month>
+              <fr:day>20</fr:day>
+            </fr:date>
+            <fr:title text="using diameter">using diameter</fr:title>
+          </fr:frontmatter>
+          <fr:mainmatter>
+            <html:p>Let <fr:tex display="inline"><![CDATA[f: X\to  X^{'}]]></fr:tex> be a mapping between metric spaces. If <fr:tex display="inline"><![CDATA[f]]></fr:tex> is <html:em>uniformly continuous</html:em> if <fr:tex display="inline"><![CDATA[\forall  \epsilon >0,]]></fr:tex> <fr:tex display="inline"><![CDATA[\exists  \delta >0]]></fr:tex> such
+that for any <fr:tex display="inline"><![CDATA[E \subset  X]]></fr:tex> with <fr:tex display="inline"><![CDATA[diam(E) < \delta ]]></fr:tex> , it follows that <fr:tex display="inline"><![CDATA[diam(f(E))<\epsilon ]]></fr:tex></html:p>
+            <html:p>you can see that these definitions are equivalent:</html:p>
+            <html:p><fr:tex display="inline"><![CDATA[\rightarrow :]]></fr:tex> fix <fr:tex display="inline"><![CDATA[\epsilon ]]></fr:tex>, and use the <fr:tex display="inline"><![CDATA[\delta ]]></fr:tex> from <fr:tex display="inline"><![CDATA[\frac {\epsilon }{2}]]></fr:tex>. Then if <fr:tex display="inline"><![CDATA[diam(E)<\delta ]]></fr:tex>, 
+for any <fr:tex display="inline"><![CDATA[x,p \in  E]]></fr:tex>, <fr:tex display="inline"><![CDATA[d(f(x), f(p))<\frac {\epsilon }{2}]]></fr:tex>, so we have that <fr:tex display="inline"><![CDATA[diam(f(E))\leq  \frac {\epsilon }{2}<\epsilon ]]></fr:tex>.</html:p>
+            <html:p><fr:tex display="inline"><![CDATA[\leftarrow :]]></fr:tex> just choose <fr:tex display="inline"><![CDATA[E=\{x,p\}]]></fr:tex>, and the claim follows. 
+  </html:p>
+          </fr:mainmatter>
+        </fr:tree>
+        <html:p>it is an property of uniformly continuous functions that they send cauchy sequences to cauchy sequences. Produce a ctx for when the function is only just continuous. Does the converse hold?</html:p>
       </fr:mainmatter>
     </fr:tree>
-    <fr:tree show-metadata="false">
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
       <fr:frontmatter>
         <fr:authors>
           <fr:author>
@@ -120,27 +247,20 @@ if <fr:tex display="inline"><![CDATA[k \geq  N]]></fr:tex>, <fr:tex display="inl
         </fr:authors>
         <fr:date>
           <fr:year>2026</fr:year>
-          <fr:month>7</fr:month>
-          <fr:day>20</fr:day>
+          <fr:month>11</fr:month>
+          <fr:day>17</fr:day>
         </fr:date>
-        <fr:uri>https://ra858.github.io/forest/anls-0005/</fr:uri>
-        <fr:display-uri>anls-0005</fr:display-uri>
-        <fr:route>/forest/anls-0005/</fr:route>
-        <fr:title text="Cauchy implies Bounded">Cauchy implies Bounded</fr:title>
-        <fr:taxon>Theorem</fr:taxon>
+        <fr:uri>https://ra858.github.io/forest/anls-000F/</fr:uri>
+        <fr:display-uri>anls-000F</fr:display-uri>
+        <fr:route>/forest/anls-000F/</fr:route>
+        <fr:title text="Completion of a metric space [1.3.E24]">Completion of a metric space [1.3.E24]</fr:title>
+        <fr:taxon>Definition</fr:taxon>
       </fr:frontmatter>
-      <fr:mainmatter><html:p><html:strong>If a rational sequence <fr:tex display="inline"><![CDATA[(a_{k})_{k \in   \mathbb {N}}]]></fr:tex> is <fr:link href="/forest/anls-0003/" title="Cauchy Sequence" uri="https://ra858.github.io/forest/anls-0003/" display-uri="anls-0003" type="local">Cauchy</fr:link>, then it is bounded.</html:strong></html:p>
-  
-    
-    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>7</fr:month><fr:day>20</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
-  Since the sequence is cauchy, choose some finite <fr:tex display="inline"><![CDATA[r]]></fr:tex>. Then if <fr:tex display="inline"><![CDATA[N \leq  n,m]]></fr:tex>, it follows that <fr:tex display="inline"><![CDATA[a_{m}-a_{n} < r]]></fr:tex>.
-  Thus, if <fr:tex display="inline"><![CDATA[N \leq  k]]></fr:tex>, <fr:tex display="inline"><![CDATA[|a_{k}-a_{N}|<r]]></fr:tex>, and <fr:tex display="inline"><![CDATA[|a_{k}|-|a_{N}| \leq  |a_{k}-a_{N}|<r]]></fr:tex>, so <fr:tex display="inline"><![CDATA[|a_{k}| < |a_{N}|+r]]></fr:tex>. Thus, by taking the maximum of 
-  the finite number of entries up to <fr:tex display="inline"><![CDATA[a_{N}]]></fr:tex> and <fr:tex display="inline"><![CDATA[|a_{N}|+r]]></fr:tex>, we can see that the sequence is indeed bounded. <fr:tex display="inline"><![CDATA[\blacksquare ]]></fr:tex>
-</fr:mainmatter></fr:tree>
-  
-</fr:mainmatter>
+      <fr:mainmatter>
+        <html:p>Define the completion of a metric space.</html:p>
+      </fr:mainmatter>
     </fr:tree>
-    <fr:tree show-metadata="false">
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
       <fr:frontmatter>
         <fr:authors>
           <fr:author>
@@ -149,16 +269,114 @@ if <fr:tex display="inline"><![CDATA[k \geq  N]]></fr:tex>, <fr:tex display="inl
         </fr:authors>
         <fr:date>
           <fr:year>2026</fr:year>
-          <fr:month>7</fr:month>
-          <fr:day>20</fr:day>
+          <fr:month>11</fr:month>
+          <fr:day>17</fr:day>
         </fr:date>
-        <fr:uri>https://ra858.github.io/forest/anls-0006/</fr:uri>
-        <fr:display-uri>anls-0006</fr:display-uri>
-        <fr:route>/forest/anls-0006/</fr:route>
-        <fr:title text="Product of Cauchy sequences is Cauchy">Product of Cauchy sequences is Cauchy</fr:title>
+        <fr:uri>https://ra858.github.io/forest/anls-000G/</fr:uri>
+        <fr:display-uri>anls-000G</fr:display-uri>
+        <fr:route>/forest/anls-000G/</fr:route>
+        <fr:title text="bounded function space to reals and complex is complete metric space. [4.2.4.14]">bounded function space to reals and complex is complete metric space. [4.2.4.14]</fr:title>
         <fr:taxon>Theorem</fr:taxon>
       </fr:frontmatter>
-      <fr:mainmatter />
+      <fr:mainmatter>
+        <html:p>Let <fr:tex display="inline"><![CDATA[B(X,F)]]></fr:tex> be the space of bounded functions from metric space <fr:tex display="inline"><![CDATA[X]]></fr:tex> to field <fr:tex display="inline"><![CDATA[F]]></fr:tex>. Then <fr:tex display="inline"><![CDATA[B(X,\mathbb {R})]]></fr:tex> and <fr:tex display="inline"><![CDATA[B(X,\mathbb {C})]]></fr:tex> are complete metric spaces.</html:p>
+      </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+      <fr:frontmatter>
+        <fr:authors>
+          <fr:author>
+            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+          </fr:author>
+        </fr:authors>
+        <fr:date>
+          <fr:year>2026</fr:year>
+          <fr:month>11</fr:month>
+          <fr:day>17</fr:day>
+        </fr:date>
+        <fr:uri>https://ra858.github.io/forest/anls-000H/</fr:uri>
+        <fr:display-uri>anls-000H</fr:display-uri>
+        <fr:route>/forest/anls-000H/</fr:route>
+        <fr:title text="cts mapping from compact set is uniformly cts">cts mapping from compact set is uniformly cts</fr:title>
+        <fr:taxon>Definition</fr:taxon>
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <html:p>Let <fr:tex display="inline"><![CDATA[f:K \to  X]]></fr:tex> be a continuous mapping from a compact metric space <fr:tex display="inline"><![CDATA[K]]></fr:tex> into metric space <fr:tex display="inline"><![CDATA[X]]></fr:tex>. Then <fr:tex display="inline"><![CDATA[f]]></fr:tex> is uniformly continuous.</html:p>
+        <html:p>there are two proofs: one with sq compactness and one with open covers.</html:p>
+        <fr:tree show-metadata="false">
+          <fr:frontmatter>
+            <fr:authors>
+              <fr:author>
+                <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+              </fr:author>
+            </fr:authors>
+            <fr:date>
+              <fr:year>2026</fr:year>
+              <fr:month>11</fr:month>
+              <fr:day>17</fr:day>
+            </fr:date>
+            <fr:title text="proof with open covers">proof with open covers</fr:title>
+          </fr:frontmatter>
+          <fr:mainmatter>
+            <html:p>
+      We want to show <fr:tex display="inline"><![CDATA[\forall  \epsilon  >0]]></fr:tex>, <fr:tex display="inline"><![CDATA[\exists  \delta  > 0]]></fr:tex> such that for any <fr:tex display="inline"><![CDATA[x,p \in  K]]></fr:tex>, if <fr:tex display="inline"><![CDATA[d(x,p)<\delta ]]></fr:tex>, <fr:tex display="inline"><![CDATA[d(f(x), f(p))<\epsilon ]]></fr:tex>.  
+      Fix <fr:tex display="inline"><![CDATA[\epsilon ]]></fr:tex>, and by continuity choose <fr:tex display="inline"><![CDATA[\delta _{p}]]></fr:tex> for each <fr:tex display="inline"><![CDATA[p]]></fr:tex> so that if <fr:tex display="inline"><![CDATA[d(x,p)<\delta _{p}]]></fr:tex>, <fr:tex display="inline"><![CDATA[d(f(x), f(p))<\frac {\epsilon }{2}]]></fr:tex>.  
+      Get an open cover by <fr:tex display="inline"><![CDATA[\bigcup _{p \in  K} B(p,\frac {\delta _{p}}{2})]]></fr:tex>. By compactness, a finite number of these balls cover <fr:tex display="inline"><![CDATA[K]]></fr:tex>.  
+      Let the centers of these balls be <fr:tex display="inline"><![CDATA[p_{1},p_{2}, \ldots ]]></fr:tex>. Then <fr:tex display="inline"><![CDATA[ \forall  x \in  K]]></fr:tex>, <fr:tex display="inline"><![CDATA[\exists  p_{j}]]></fr:tex> with <fr:tex display="inline"><![CDATA[d(p_{j},x)<\frac {\delta _{p_{j}}}{2}]]></fr:tex>.
+      The idea is that since we want to bound the distance <fr:tex display="inline"><![CDATA[d(f(p), f(x))]]></fr:tex>, we do this with the triangle inequality since we know  <fr:tex display="inline"><![CDATA[d(f(p_{j}),f(x))<\frac {\epsilon }{2}]]></fr:tex>. 
+      We dont know the distance <fr:tex display="inline"><![CDATA[d(f(p_{j}), f(p))]]></fr:tex> yet, but we would like it to be less than <fr:tex display="inline"><![CDATA[\frac {\epsilon }{2}]]></fr:tex>.
+      To do this, note that by the triangle inequality on <fr:tex display="inline"><![CDATA[K]]></fr:tex>,  <fr:tex display="inline"><![CDATA[d(p_{j}, p) \leq  d(p,x)+d(x,p_{j}) \leq  d(x,p)+ \frac {\delta _{p_{j}}}{2}]]></fr:tex>. However, we can choose <fr:tex display="inline"><![CDATA[d(x,p)]]></fr:tex> however 
+      small we want. Let <fr:tex display="inline"><![CDATA[d(x,p)<\delta =\frac {min(\delta _{p_{1}}, \delta _{p_{2}}, \ldots )}{2}]]></fr:tex>. Then, <fr:tex display="inline"><![CDATA[d(p_{j},p)<\delta _{p_{j}}]]></fr:tex>, and so <fr:tex display="inline"><![CDATA[d(f(p_{j}), f(p))<\frac {\epsilon }{2}]]></fr:tex>.
+      By the triangle inequality, <fr:tex display="inline"><![CDATA[d(f(x), f(p))\leq  d(f(p),f(p_{j}))+d(f(p_{j}),f(x))<\frac {\epsilon }{2}+\frac {\epsilon }{2}=\epsilon ]]></fr:tex>.
+    </html:p>
+          </fr:mainmatter>
+        </fr:tree>
+        <fr:tree show-metadata="false">
+          <fr:frontmatter>
+            <fr:authors>
+              <fr:author>
+                <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+              </fr:author>
+            </fr:authors>
+            <fr:date>
+              <fr:year>2026</fr:year>
+              <fr:month>11</fr:month>
+              <fr:day>17</fr:day>
+            </fr:date>
+            <fr:title text="proof with sequential compactness">proof with sequential compactness</fr:title>
+          </fr:frontmatter>
+          <fr:mainmatter>
+            <html:p>Assume that <fr:tex display="inline"><![CDATA[f]]></fr:tex> is not uniformly continuous. Then <fr:tex display="inline"><![CDATA[\exists  \epsilon >0]]></fr:tex> such that <fr:tex display="inline"><![CDATA[\forall  \delta >0 \exists  x,p \in  K]]></fr:tex> so that <fr:tex display="inline"><![CDATA[d(x,p)<\delta ]]></fr:tex> and <fr:tex display="inline"><![CDATA[\epsilon  \leq  d(f(x),f(p))]]></fr:tex>.
+    Let <fr:tex display="inline"><![CDATA[\delta =\frac {1}{n}]]></fr:tex>. Then <fr:tex display="inline"><![CDATA[\forall  n \in  \mathbb {N}, \exists  x_{n}, p_{n}]]></fr:tex> so that the before conditions hold.
+    By sequential compactness, we have a subsequence <fr:tex display="inline"><![CDATA[\{x_{n_{k}}\}]]></fr:tex> that converges to <fr:tex display="inline"><![CDATA[x^{*} \in  K]]></fr:tex>. We claim that <fr:tex display="inline"><![CDATA[\{p_{n_{k}}\}]]></fr:tex> also converges to <fr:tex display="inline"><![CDATA[x^{*}]]></fr:tex>.
+    By the triangle inequality, <fr:tex display="inline"><![CDATA[d(p_{n_{k}}, x^{*}) \leq  d(x_{n_{k}}, x^{*})+d(x_{n_{k}}, p_{n_{k}})]]></fr:tex>. The RHS goes to 0, and distances are nonnegative, so by the squeeze theorem
+    the LHS goes to <fr:tex display="inline"><![CDATA[0]]></fr:tex>. So the two subsequences converge to the same point <fr:tex display="inline"><![CDATA[x^{*}]]></fr:tex>, but their distance is bounded below by <fr:tex display="inline"><![CDATA[\epsilon ]]></fr:tex>, which yields a contradiction.
+    </html:p>
+          </fr:mainmatter>
+        </fr:tree>
+      </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+      <fr:frontmatter>
+        <fr:authors>
+          <fr:author>
+            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+          </fr:author>
+        </fr:authors>
+        <fr:date>
+          <fr:year>2026</fr:year>
+          <fr:month>11</fr:month>
+          <fr:day>17</fr:day>
+        </fr:date>
+        <fr:uri>https://ra858.github.io/forest/anls-000E/</fr:uri>
+        <fr:display-uri>anls-000E</fr:display-uri>
+        <fr:route>/forest/anls-000E/</fr:route>
+        <fr:title text="reals as rational cauchy sequences">reals as rational cauchy sequences</fr:title>
+        <fr:taxon />
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <html:p>The reals, <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex> are equivalent to the set of equivalence classes of rational convergent cauchy sequences.</html:p>
+      </fr:mainmatter>
     </fr:tree>
     <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
       <fr:frontmatter>
@@ -203,8 +421,33 @@ if <fr:tex display="inline"><![CDATA[k \geq  N]]></fr:tex>, <fr:tex display="inl
         <fr:display-uri>anls-000A</fr:display-uri>
         <fr:route>/forest/anls-000A/</fr:route>
         <fr:title text="cont &lt;=&gt; pullback of any open set is open [1.4.8]">cont &lt;=&gt; pullback of any open set is open [1.4.8]</fr:title>
+        <fr:taxon>Theorem</fr:taxon>
       </fr:frontmatter>
-      <fr:mainmatter>thm<html:p>Let <fr:tex display="inline"><![CDATA[X]]></fr:tex> and <fr:tex display="inline"><![CDATA[Y]]></fr:tex> be metric spaces. Then <fr:tex display="inline"><![CDATA[f:X \to  Y]]></fr:tex> is continuous iff for any open set <fr:tex display="inline"><![CDATA[V \in  Y]]></fr:tex>, <fr:tex display="inline"><![CDATA[f^{-1}(V)]]></fr:tex> is open.</html:p></fr:mainmatter>
+      <fr:mainmatter>
+        <html:p>Let <fr:tex display="inline"><![CDATA[X]]></fr:tex> and <fr:tex display="inline"><![CDATA[Y]]></fr:tex> be metric spaces. Then <fr:tex display="inline"><![CDATA[f:X \to  Y]]></fr:tex> is continuous iff for any open set <fr:tex display="inline"><![CDATA[V \in  Y]]></fr:tex>, <fr:tex display="inline"><![CDATA[f^{-1}(V)]]></fr:tex> is open.</html:p>
+      </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+      <fr:frontmatter>
+        <fr:authors>
+          <fr:author>
+            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+          </fr:author>
+        </fr:authors>
+        <fr:date>
+          <fr:year>2026</fr:year>
+          <fr:month>11</fr:month>
+          <fr:day>16</fr:day>
+        </fr:date>
+        <fr:uri>https://ra858.github.io/forest/anls-000B/</fr:uri>
+        <fr:display-uri>anls-000B</fr:display-uri>
+        <fr:route>/forest/anls-000B/</fr:route>
+        <fr:title text="cont mapping determined by dense subset on domain">cont mapping determined by dense subset on domain</fr:title>
+        <fr:taxon>Problem</fr:taxon>
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <html:p>Let <fr:tex display="inline"><![CDATA[f: X \to  Y]]></fr:tex> be a continuous mapping between metric spaces. <fr:tex display="inline"><![CDATA[E \in  X]]></fr:tex> is dense in <fr:tex display="inline"><![CDATA[X]]></fr:tex>. Then <fr:tex display="inline"><![CDATA[f(X)]]></fr:tex> is dense in <fr:tex display="inline"><![CDATA[Y]]></fr:tex>, and if <fr:tex display="inline"><![CDATA[f(p)=g(p)]]></fr:tex> for all <fr:tex display="inline"><![CDATA[p \in  E]]></fr:tex>, then <fr:tex display="inline"><![CDATA[f(p)=g(p)]]></fr:tex> for all <fr:tex display="inline"><![CDATA[p \in  X]]></fr:tex>.</html:p>
+      </fr:mainmatter>
     </fr:tree>
     <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
       <fr:frontmatter>
@@ -222,7 +465,7 @@ if <fr:tex display="inline"><![CDATA[k \geq  N]]></fr:tex>, <fr:tex display="inl
         <fr:display-uri>anls-0009</fr:display-uri>
         <fr:route>/forest/anls-0009/</fr:route>
         <fr:title text="cont mapping of compact is compact [1.4.14]">cont mapping of compact is compact [1.4.14]</fr:title>
-        <fr:taxon>thm</fr:taxon>
+        <fr:taxon>Theorem</fr:taxon>
       </fr:frontmatter>
       <fr:mainmatter><html:p>Let <fr:tex display="inline"><![CDATA[f]]></fr:tex> be a continuous mapping from compact metric space <fr:tex display="inline"><![CDATA[X]]></fr:tex> into metric space <fr:tex display="inline"><![CDATA[Y]]></fr:tex>. Then <fr:tex display="inline"><![CDATA[f(X)]]></fr:tex> is compact.</html:p>
   
@@ -259,6 +502,50 @@ if <fr:tex display="inline"><![CDATA[k \geq  N]]></fr:tex>, <fr:tex display="inl
 </fr:mainmatter></fr:tree>
   
 </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+      <fr:frontmatter>
+        <fr:authors>
+          <fr:author>
+            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+          </fr:author>
+        </fr:authors>
+        <fr:date>
+          <fr:year>2026</fr:year>
+          <fr:month>11</fr:month>
+          <fr:day>16</fr:day>
+        </fr:date>
+        <fr:uri>https://ra858.github.io/forest/anls-000D/</fr:uri>
+        <fr:display-uri>anls-000D</fr:display-uri>
+        <fr:route>/forest/anls-000D/</fr:route>
+        <fr:title text="f continuous from compact space &lt;=&gt; graph compact [1.4.E6]">f continuous from compact space &lt;=&gt; graph compact [1.4.E6]</fr:title>
+        <fr:taxon>Problem</fr:taxon>
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <html:p>Let <fr:tex display="inline"><![CDATA[f: E \to  Y]]></fr:tex> be a mapping from a compact metric space to a metric space. Then <fr:tex display="inline"><![CDATA[f]]></fr:tex> is continuous iff the graph, or the set of points <fr:tex display="inline"><![CDATA[(x,f(x))]]></fr:tex> is compact.</html:p>
+      </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+      <fr:frontmatter>
+        <fr:authors>
+          <fr:author>
+            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+          </fr:author>
+        </fr:authors>
+        <fr:date>
+          <fr:year>2026</fr:year>
+          <fr:month>11</fr:month>
+          <fr:day>16</fr:day>
+        </fr:date>
+        <fr:uri>https://ra858.github.io/forest/anls-000C/</fr:uri>
+        <fr:display-uri>anls-000C</fr:display-uri>
+        <fr:route>/forest/anls-000C/</fr:route>
+        <fr:title text="open set in \mathbb {R} &lt;=&gt; countably many intervals">open set in <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex> &lt;=&gt; countably many intervals</fr:title>
+        <fr:taxon />
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <html:p>Any open set in <fr:tex display="inline"><![CDATA[\mathbb {R}]]></fr:tex> is a union of countably many open intervals.</html:p>
+      </fr:mainmatter>
     </fr:tree>
     <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
       <fr:frontmatter>

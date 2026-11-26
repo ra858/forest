@@ -16,8 +16,11 @@
     <fr:display-uri>anls-000A</fr:display-uri>
     <fr:route>/forest/anls-000A/</fr:route>
     <fr:title text="cont &lt;=&gt; pullback of any open set is open [1.4.8]">cont &lt;=&gt; pullback of any open set is open [1.4.8]</fr:title>
+    <fr:taxon>Theorem</fr:taxon>
   </fr:frontmatter>
-  <fr:mainmatter>thm<html:p>Let <fr:tex display="inline"><![CDATA[X]]></fr:tex> and <fr:tex display="inline"><![CDATA[Y]]></fr:tex> be metric spaces. Then <fr:tex display="inline"><![CDATA[f:X \to  Y]]></fr:tex> is continuous iff for any open set <fr:tex display="inline"><![CDATA[V \in  Y]]></fr:tex>, <fr:tex display="inline"><![CDATA[f^{-1}(V)]]></fr:tex> is open.</html:p></fr:mainmatter>
+  <fr:mainmatter>
+    <html:p>Let <fr:tex display="inline"><![CDATA[X]]></fr:tex> and <fr:tex display="inline"><![CDATA[Y]]></fr:tex> be metric spaces. Then <fr:tex display="inline"><![CDATA[f:X \to  Y]]></fr:tex> is continuous iff for any open set <fr:tex display="inline"><![CDATA[V \in  Y]]></fr:tex>, <fr:tex display="inline"><![CDATA[f^{-1}(V)]]></fr:tex> is open.</html:p>
+  </fr:mainmatter>
   <fr:backmatter>
     <fr:tree show-metadata="false" hidden-when-empty="true">
       <fr:frontmatter>

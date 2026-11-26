@@ -9,18 +9,17 @@
     </fr:authors>
     <fr:date>
       <fr:year>2026</fr:year>
-      <fr:month>7</fr:month>
-      <fr:day>1</fr:day>
+      <fr:month>11</fr:month>
+      <fr:day>17</fr:day>
     </fr:date>
-    <fr:uri>https://ra858.github.io/forest/set-0001/</fr:uri>
-    <fr:display-uri>set-0001</fr:display-uri>
-    <fr:route>/forest/set-0001/</fr:route>
-    <fr:title text="Finite Set">Finite Set</fr:title>
-    <fr:taxon>Definition</fr:taxon>
+    <fr:uri>https://ra858.github.io/forest/anls-000G/</fr:uri>
+    <fr:display-uri>anls-000G</fr:display-uri>
+    <fr:route>/forest/anls-000G/</fr:route>
+    <fr:title text="bounded function space to reals and complex is complete metric space. [4.2.4.14]">bounded function space to reals and complex is complete metric space. [4.2.4.14]</fr:title>
+    <fr:taxon>Theorem</fr:taxon>
   </fr:frontmatter>
   <fr:mainmatter>
-    <html:p>A set <fr:tex display="inline"><![CDATA[A]]></fr:tex> is called a <html:strong><html:em>finite set</html:em></html:strong> if there is a bijection between <fr:tex display="inline"><![CDATA[A]]></fr:tex> and some set <fr:tex display="inline"><![CDATA[\{1,2, \ldots  , n\}]]></fr:tex>, the set of all positive integers less than
-or equal to <fr:tex display="inline"><![CDATA[n]]></fr:tex>. In this case <fr:tex display="inline"><![CDATA[A]]></fr:tex> is said to have <fr:tex display="inline"><![CDATA[n]]></fr:tex> elements.</html:p>
+    <html:p>Let <fr:tex display="inline"><![CDATA[B(X,F)]]></fr:tex> be the space of bounded functions from metric space <fr:tex display="inline"><![CDATA[X]]></fr:tex> to field <fr:tex display="inline"><![CDATA[F]]></fr:tex>. Then <fr:tex display="inline"><![CDATA[B(X,\mathbb {R})]]></fr:tex> and <fr:tex display="inline"><![CDATA[B(X,\mathbb {C})]]></fr:tex> are complete metric spaces.</html:p>
   </fr:mainmatter>
   <fr:backmatter>
     <fr:tree show-metadata="false" hidden-when-empty="true">
