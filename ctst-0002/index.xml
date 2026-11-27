@@ -12,9 +12,9 @@
       <fr:month>11</fr:month>
       <fr:day>25</fr:day>
     </fr:date>
-    <fr:uri>https://ra858.github.io/forest/putnam-0002/</fr:uri>
-    <fr:display-uri>putnam-0002</fr:display-uri>
-    <fr:route>/forest/putnam-0002/</fr:route>
+    <fr:uri>https://ra858.github.io/forest/ctst-0002/</fr:uri>
+    <fr:display-uri>ctst-0002</fr:display-uri>
+    <fr:route>/forest/ctst-0002/</fr:route>
     <fr:title text="putnam2025A1">putnam2025A1</fr:title>
     <fr:taxon>Problem</fr:taxon>
   </fr:frontmatter>

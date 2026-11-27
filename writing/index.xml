@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/forest/default.xsl"?>
+<fr:tree xmlns:fr="http://www.forester-notes.org" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:xml="http://www.w3.org/XML/1998/namespace" root="false" base-url="/forest/">
+  <fr:frontmatter>
+    <fr:authors>
+      <fr:author>
+        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+      </fr:author>
+    </fr:authors>
+    <fr:date>
+      <fr:year>2026</fr:year>
+      <fr:month>11</fr:month>
+      <fr:day>27</fr:day>
+    </fr:date>
+    <fr:uri>https://ra858.github.io/forest/writing/</fr:uri>
+    <fr:display-uri>writing</fr:display-uri>
+    <fr:route>/forest/writing/</fr:route>
+    <fr:title text="note philosophy">note philosophy</fr:title>
+  </fr:frontmatter>
+  <fr:mainmatter>
+    <html:p>The following principles were arrived at with the help of trebor and jom sterling's pages, and with the advice of arthur schopenhauer and etropy.</html:p>
+    <html:ul><html:li>keep <fr:link href="https://www.forester-notes.org/tfmt-0007/" type="external">atomicity</fr:link></html:li>
+  <html:li>for definitions and theorems, have as many worked examples as possible. If the example is significant and might recur in another tree, make it its own tree.</html:li>
+  <html:li>I will include the intermediate processes and natural language intuition of proofs.</html:li>
+  <html:li><fr:link href="https://terrytao.wordpress.com/career-advice/ask-yourself-dumb-questions-and-answer-them/" type="external">ASK DUMB QUESTIONS</fr:link></html:li></html:ul>
+  </fr:mainmatter>
+  <fr:backmatter>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="References">References</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Context">Context</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+          <fr:frontmatter>
+            <fr:authors>
+              <fr:author>
+                <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+              </fr:author>
+            </fr:authors>
+            <fr:uri>https://ra858.github.io/forest/clearing/</fr:uri>
+            <fr:display-uri>clearing</fr:display-uri>
+            <fr:route>/forest/clearing/</fr:route>
+            <fr:title text="A Clearing">A Clearing</fr:title>
+          </fr:frontmatter>
+          <fr:mainmatter>
+            <html:p>You happen upon a clearing in the forest.</html:p>
+            <html:ul><html:li><fr:link href="../anls/index.xml" type="external">Analysis</fr:link></html:li>
+  <html:li><fr:link href="../lnal/index.xml" type="external">Linear Algebra</fr:link></html:li>
+  <html:li><fr:link href="../alg/index.xml" type="external">Algebra</fr:link></html:li>
+  <html:li><fr:link href="../cplx/index.xml" type="external">Complexity Theory</fr:link></html:li>
+  <html:li><fr:link href="../arch/index.xml" type="external">Computer Architecture</fr:link></html:li>
+  <html:li><fr:link href="../soft/index.xml" type="external">Computer Software</fr:link></html:li>
+  <html:li><fr:link href="../ctst/index.xml" type="external">Contests</fr:link></html:li></html:ul>
+            <fr:tree show-metadata="false">
+              <fr:frontmatter>
+                <fr:authors>
+                  <fr:author>
+                    <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+                  </fr:author>
+                </fr:authors>
+                <fr:date>
+                  <fr:year>2026</fr:year>
+                  <fr:month>11</fr:month>
+                  <fr:day>27</fr:day>
+                </fr:date>
+                <fr:uri>https://ra858.github.io/forest/writing/</fr:uri>
+                <fr:display-uri>writing</fr:display-uri>
+                <fr:route>/forest/writing/</fr:route>
+                <fr:title text="note philosophy">note philosophy</fr:title>
+              </fr:frontmatter>
+              <fr:mainmatter>
+                <html:p>The following principles were arrived at with the help of trebor and jom sterling's pages, and with the advice of arthur schopenhauer and etropy.</html:p>
+                <html:ul><html:li>keep <fr:link href="https://www.forester-notes.org/tfmt-0007/" type="external">atomicity</fr:link></html:li>
+  <html:li>for definitions and theorems, have as many worked examples as possible. If the example is significant and might recur in another tree, make it its own tree.</html:li>
+  <html:li>I will include the intermediate processes and natural language intuition of proofs.</html:li>
+  <html:li><fr:link href="https://terrytao.wordpress.com/career-advice/ask-yourself-dumb-questions-and-answer-them/" type="external">ASK DUMB QUESTIONS</fr:link></html:li></html:ul>
+              </fr:mainmatter>
+            </fr:tree>
+            <html:div id="forest-graph" />
+            <html:script type="module" src="/forest/bafkrmibjhzwc5r6ruqo4hkzupriyypxfifsze4w2ujsljks7oc6de4jdcq.js" />
+          </fr:mainmatter>
+        </fr:tree>
+      </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Backlinks">Backlinks</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Related">Related</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Contributions">Contributions</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+  </fr:backmatter>
+</fr:tree>

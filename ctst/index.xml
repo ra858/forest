@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/forest/default.xsl"?>
+<fr:tree xmlns:fr="http://www.forester-notes.org" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:xml="http://www.w3.org/XML/1998/namespace" root="false" base-url="/forest/">
+  <fr:frontmatter>
+    <fr:authors>
+      <fr:author>
+        <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+      </fr:author>
+    </fr:authors>
+    <fr:date>
+      <fr:year>2026</fr:year>
+      <fr:month>11</fr:month>
+      <fr:day>27</fr:day>
+    </fr:date>
+    <fr:uri>https://ra858.github.io/forest/ctst/</fr:uri>
+    <fr:display-uri>ctst</fr:display-uri>
+    <fr:route>/forest/ctst/</fr:route>
+    <fr:title text="Contests">Contests</fr:title>
+    <fr:taxon />
+  </fr:frontmatter>
+  <fr:mainmatter>
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+      <fr:frontmatter>
+        <fr:authors>
+          <fr:author>
+            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+          </fr:author>
+        </fr:authors>
+        <fr:date>
+          <fr:year>2026</fr:year>
+          <fr:month>11</fr:month>
+          <fr:day>25</fr:day>
+        </fr:date>
+        <fr:uri>https://ra858.github.io/forest/ctst-0002/</fr:uri>
+        <fr:display-uri>ctst-0002</fr:display-uri>
+        <fr:route>/forest/ctst-0002/</fr:route>
+        <fr:title text="putnam2025A1">putnam2025A1</fr:title>
+        <fr:taxon>Problem</fr:taxon>
+      </fr:frontmatter>
+      <fr:mainmatter><html:p>Let <fr:tex display="inline"><![CDATA[m_{0}]]></fr:tex> and <fr:tex display="inline"><![CDATA[n_{0}]]></fr:tex> be positive integers. Define relatively prime <fr:tex display="inline"><![CDATA[m_{k+1}, n_{k+1}]]></fr:tex> as the integers such that 
+<fr:tex display="block"><![CDATA[\frac {m_{k+1}}{n_{k+1}}= \frac {2m_{k}+1}{2n_{k}+1}]]></fr:tex>
+Show that all but finitely many <fr:tex display="inline"><![CDATA[2m_{k}+1,2n_{k}+1]]></fr:tex> pairs are relatively prime.</html:p>
+  
+    
+    <fr:tree show-metadata="false" toc="false"><fr:frontmatter><fr:authors><fr:author><fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link></fr:author></fr:authors><fr:date><fr:year>2026</fr:year><fr:month>11</fr:month><fr:day>25</fr:day></fr:date><fr:taxon>Proof</fr:taxon></fr:frontmatter><fr:mainmatter>
+  
+</fr:mainmatter></fr:tree>
+  
+</fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+      <fr:frontmatter>
+        <fr:authors>
+          <fr:author>
+            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+          </fr:author>
+        </fr:authors>
+        <fr:date>
+          <fr:year>2026</fr:year>
+          <fr:month>11</fr:month>
+          <fr:day>25</fr:day>
+        </fr:date>
+        <fr:uri>https://ra858.github.io/forest/ctst-0001/</fr:uri>
+        <fr:display-uri>ctst-0001</fr:display-uri>
+        <fr:route>/forest/ctst-0001/</fr:route>
+        <fr:title text="putnam2025A2">putnam2025A2</fr:title>
+        <fr:taxon>Problem</fr:taxon>
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <html:p>Find the largest real <fr:tex display="inline"><![CDATA[a]]></fr:tex> and smallest real <fr:tex display="inline"><![CDATA[b]]></fr:tex> such that <fr:tex display="block"><![CDATA[ax(\pi -x) \leq  \sin {x}\leq  bx(\pi -x)]]></fr:tex> for all <fr:tex display="inline"><![CDATA[x \in  [0,\pi ]]]></fr:tex></html:p>
+      </fr:mainmatter>
+    </fr:tree>
+  </fr:mainmatter>
+  <fr:backmatter>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="References">References</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Context">Context</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Backlinks">Backlinks</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Related">Related</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+    <fr:tree show-metadata="false" hidden-when-empty="true">
+      <fr:frontmatter>
+        <fr:authors />
+        <fr:title text="Contributions">Contributions</fr:title>
+      </fr:frontmatter>
+      <fr:mainmatter />
+    </fr:tree>
+  </fr:backmatter>
+</fr:tree>

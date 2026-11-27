@@ -29,6 +29,32 @@
         <fr:date>
           <fr:year>2026</fr:year>
           <fr:month>11</fr:month>
+          <fr:day>27</fr:day>
+        </fr:date>
+        <fr:uri>https://ra858.github.io/forest/lnal-0005/</fr:uri>
+        <fr:display-uri>lnal-0005</fr:display-uri>
+        <fr:route>/forest/lnal-0005/</fr:route>
+        <fr:title text="scalar product">scalar product</fr:title>
+        <fr:taxon>Definition</fr:taxon>
+      </fr:frontmatter>
+      <fr:mainmatter>
+        <html:p>One way to think about the scalar product is "how similar two vectors are, scaled by how big they are." Similarity makes us think of metrics.
+However, taking the SP between two of the same vectors does not give <fr:tex display="inline"><![CDATA[0]]></fr:tex>, like in metric spaces. Instead, it gives the norm. Let's ignore the norm for a second and imagine
+the scalar product between scaled-down unit vectors. Fix a vector <fr:tex display="inline"><![CDATA[v]]></fr:tex>. Then the scalar product <fr:tex display="inline"><![CDATA[\langle  v, a \rangle ]]></fr:tex> just becomes 'if you were in an orthonormal basis, what would be your coefficient when representing me.' Evidently when <fr:tex display="inline"><![CDATA[v=a]]></fr:tex> it should be <fr:tex display="inline"><![CDATA[1]]></fr:tex>, and it is. When they are orthogonal, it is <fr:tex display="inline"><![CDATA[0]]></fr:tex>. If the two vectors aren't unit, the SP just gets scaled by their norms.
+
+</html:p>
+      </fr:mainmatter>
+    </fr:tree>
+    <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
+      <fr:frontmatter>
+        <fr:authors>
+          <fr:author>
+            <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
+          </fr:author>
+        </fr:authors>
+        <fr:date>
+          <fr:year>2026</fr:year>
+          <fr:month>11</fr:month>
           <fr:day>18</fr:day>
         </fr:date>
         <fr:uri>https://ra858.github.io/forest/lnal-0004/</fr:uri>

@@ -31,9 +31,9 @@
           <fr:month>11</fr:month>
           <fr:day>25</fr:day>
         </fr:date>
-        <fr:uri>https://ra858.github.io/forest/putnam-0002/</fr:uri>
-        <fr:display-uri>putnam-0002</fr:display-uri>
-        <fr:route>/forest/putnam-0002/</fr:route>
+        <fr:uri>https://ra858.github.io/forest/ctst-0002/</fr:uri>
+        <fr:display-uri>ctst-0002</fr:display-uri>
+        <fr:route>/forest/ctst-0002/</fr:route>
         <fr:title text="putnam2025A1">putnam2025A1</fr:title>
         <fr:taxon>Problem</fr:taxon>
       </fr:frontmatter>
@@ -60,9 +60,9 @@ Show that all but finitely many <fr:tex display="inline"><![CDATA[2m_{k}+1,2n_{k
           <fr:month>11</fr:month>
           <fr:day>25</fr:day>
         </fr:date>
-        <fr:uri>https://ra858.github.io/forest/putnam-0001/</fr:uri>
-        <fr:display-uri>putnam-0001</fr:display-uri>
-        <fr:route>/forest/putnam-0001/</fr:route>
+        <fr:uri>https://ra858.github.io/forest/ctst-0001/</fr:uri>
+        <fr:display-uri>ctst-0001</fr:display-uri>
+        <fr:route>/forest/ctst-0001/</fr:route>
         <fr:title text="putnam2025A2">putnam2025A2</fr:title>
         <fr:taxon>Problem</fr:taxon>
       </fr:frontmatter>
@@ -248,30 +248,7 @@ we can just take the maximum of these and say the function is bounded. sorry for
         <fr:authors />
         <fr:title text="Backlinks">Backlinks</fr:title>
       </fr:frontmatter>
-      <fr:mainmatter>
-        <fr:tree show-metadata="true" expanded="false" toc="false" numbered="false">
-          <fr:frontmatter>
-            <fr:authors>
-              <fr:author>
-                <fr:link href="/forest/makurage/" title="makurage" uri="https://ra858.github.io/forest/makurage/" display-uri="makurage" type="local">makurage</fr:link>
-              </fr:author>
-            </fr:authors>
-            <fr:uri>https://ra858.github.io/forest/clearing/</fr:uri>
-            <fr:display-uri>clearing</fr:display-uri>
-            <fr:route>/forest/clearing/</fr:route>
-            <fr:title text="A Clearing">A Clearing</fr:title>
-          </fr:frontmatter>
-          <fr:mainmatter>
-            <html:p>You happen upon a clearing in the forest. The sun is beautiful, and the grass is soft.. Take a rest here?</html:p>
-            <html:ul><html:li><fr:link href="../anls/index.xml" type="external">Analysis</fr:link></html:li>
-  <html:li><fr:link href="../alg/index.xml" type="external">Algebra</fr:link></html:li>
-  <html:li><fr:link href="../alg-lnal.tree" type="external">Linear Algebra</fr:link></html:li>
-  <html:li><fr:link href="/forest/theory/" title="Theory" uri="https://ra858.github.io/forest/theory/" display-uri="theory" type="local">Theory</fr:link></html:li>
-  <html:li><fr:link href="/forest/examples/" title="Examples" uri="https://ra858.github.io/forest/examples/" display-uri="examples" type="local">Examples</fr:link></html:li>
-  <html:li><fr:link href="/forest/problems/" title="Problems" uri="https://ra858.github.io/forest/problems/" display-uri="problems" type="local">Problems</fr:link></html:li></html:ul>
-          </fr:mainmatter>
-        </fr:tree>
-      </fr:mainmatter>
+      <fr:mainmatter />
     </fr:tree>
     <fr:tree show-metadata="false" hidden-when-empty="true">
       <fr:frontmatter>

@@ -30,7 +30,7 @@
           <header class="header">
             <nav class="nav">
               <div class="logo">
-                <a href="{/f:tree/@base-url}/clearing/index.xml" title="Clearing">
+                <a href="{/f:tree/@base-url}/clearing/index.xml" title="A Clearing">
                   <xsl:text>« Clearing</xsl:text>
                 </a>
               </div>
